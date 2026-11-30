@@ -1,0 +1,59 @@
+<% content_for :grid_word do %>PLAYFULLY<% end %>
+<% content_for :title, t('.meta_title') %>
+<% content_for :description, t('.meta_description') %>
+
+<%= render 'intro', label: t('.label'), title: t('.title'), subtitle: t('.subtitle') %>
+
+<nav class="mx-auto -mt-4 mb-8 flex max-w-2xl flex-wrap justify-center gap-3" aria-label="<%= t('.jump_to') %>">
+  <% %w[personal organizational collective].each do |key| %>
+    <%= link_to t("pages.shared.#{key}"), "##{key}", class: "btn-secondary !px-4 !py-2 !text-xs" %>
+  <% end %>
+</nav>
+
+<% { "personal" => "♡", "organizational" => "✳", "collective" => "◎" }.each do |key, icon| %>
+  <section id="<%= key %>" class="scroll-mt-8 py-10">
+    <div class="intent-card mx-auto max-w-3xl !p-8 hover:!transform-none">
+      <div class="flex items-center justify-between">
+        <h2 class="mb-0"><%= t("pages.shared.#{key}") %></h2>
+        <span class="text-3xl" aria-hidden="true"><%= icon %></span>
+      </div>
+      <p class="hand mt-2 text-xl"><%= t(".#{key}_for") %></p>
+      <p class="mt-4"><%= t(".#{key}_text") %></p>
+      <h3 class="section-label mt-6"><%= t('.think_of') %></h3>
+      <ul class="mt-3 grid gap-2 sm:grid-cols-2">
+        <% t(".#{key}_examples").each do |example| %>
+          <li class="flex gap-2 text-muted"><span class="text-leaf" aria-hidden="true">✳</span><span><%= example %></span></li>
+        <% end %>
+      </ul>
+      <p class="mt-6 text-base text-muted"><%= t(".#{key}_core") %></p>
+    </div>
+  </section>
+<% end %>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('.one_way_title') %></h2>
+    <p class="text-muted"><%= t('.one_way_text') %></p>
+    <div class="mt-6"><%= link_to "#{t('.one_way_link')} →", how_we_work_path, class: "font-semibold" %></div>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+    <div class="intent-card hover:!transform-none">
+      <h2 class="hand text-2xl sm:text-3xl"><%= t('.work_with_title') %></h2>
+      <p class="text-base text-muted"><%= t('.work_with_text') %></p>
+      <ul class="mt-3 space-y-1 text-base text-muted">
+        <% t('.work_with_items').each do |item| %>
+          <li class="flex gap-2"><span class="text-leaf" aria-hidden="true">✳</span><span><%= item %></span></li>
+        <% end %>
+      </ul>
+      <div class="mt-6"><%= render 'layouts/button', text: contact_label, href: contact_href, size: "small" %></div>
+    </div>
+    <div class="intent-card hover:!transform-none">
+      <h2 class="hand text-2xl sm:text-3xl"><%= t('.partners_title') %></h2>
+      <p class="text-base text-muted"><%= t('.partners_text') %></p>
+      <div class="mt-6"><%= render 'layouts/button', text: t('.partners_link'), href: about_path(anchor: "partners"), style: "secondary", size: "small" %></div>
+    </div>
+  </div>
+</section>

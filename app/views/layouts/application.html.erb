@@ -1,9 +1,21 @@
 <!DOCTYPE html>
 <html lang="<%= I18n.locale %>">
   <head>
-    <title>Playground Amsterdam</title>
+    <title><%= page_title %></title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="<%= page_description %>">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Playground Amsterdam">
+    <meta property="og:title" content="<%= page_title %>">
+    <meta property="og:description" content="<%= page_description %>">
+    <meta property="og:url" content="<%= request.original_url %>">
+    <meta property="og:locale" content="<%= I18n.locale == :nl ? "nl_NL" : "en_US" %>">
+    <% if request.get? && params[:controller] == "pages" %>
+      <% I18n.available_locales.each do |locale| %>
+        <link rel="alternate" hreflang="<%= locale %>" href="<%= url_for(locale: locale, only_path: false) %>">
+      <% end %>
+    <% end %>
     <meta name="theme-color" content="#f7f5e9">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="mobile-web-app-capable" content="yes">
@@ -26,11 +38,12 @@
     <%= javascript_importmap_tags %>
   </head>
   <body class="min-h-screen overflow-x-hidden">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-forest focus:px-4 focus:py-2 focus:text-white"><%= t('global.skip_to_content') %></a>
     <header class="w-full">
       <%= render 'layouts/header' %>
     </header>
     <%= yield :hero %>
-    <main class="mx-auto max-w-5xl px-6 py-8 sm:px-10">
+    <main id="main" class="mx-auto max-w-5xl px-6 py-8 sm:px-10">
       <%= render "layouts/flash" %>
       <%= yield %>
     </main>

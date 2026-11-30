@@ -1,0 +1,64 @@
+<% content_for :grid_word do %>AMSTERDAM<% end %>
+<% content_for :title, t('.meta_title') %>
+<% content_for :description, t('.meta_description') %>
+
+<%= render 'intro', label: t('.label'), title: t('.title'), subtitle: t('.subtitle') %>
+
+<section class="py-8">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.vision_title') %></h2>
+    <p><%= t('.vision_text_1') %></p>
+    <p><%= t('.vision_text_2') %></p>
+    <p class="mt-4"><%= link_to "#{t('.vision_link')} →", vision_path, class: "font-semibold" %></p>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.background_title') %></h2>
+    <p><%= t('.background_text_1') %></p>
+    <p><%= t('.background_text_2') %></p>
+    <p class="mt-4"><%= link_to "#{t('.background_link')} →", stories_path, class: "font-semibold" %></p>
+  </div>
+</section>
+
+<section id="partners" class="scroll-mt-8 py-12">
+  <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+    <div class="intent-card hover:!transform-none">
+      <h2 class="hand text-2xl sm:text-3xl"><%= t('.initiator_title') %></h2>
+      <p class="text-base text-muted"><%= t('.initiator_text') %></p>
+    </div>
+    <div class="intent-card hover:!transform-none">
+      <h2 class="hand text-2xl sm:text-3xl"><%= t('.partners_title') %></h2>
+      <p class="text-base text-muted"><%= t('.partners_text') %></p>
+      <div class="mt-4"><%= render 'layouts/button', text: contact_label, href: contact_href, size: "small" %></div>
+    </div>
+  </div>
+</section>
+
+<section id="values" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('.values_title') %></h2>
+    <p class="text-muted"><%= t('.values_intro') %></p>
+  </div>
+  <dl class="mx-auto mt-8 max-w-2xl space-y-6">
+    <% %w[freedom curiosity welcome meeting meaning].each do |value| %>
+      <div class="grid gap-1 sm:grid-cols-[10rem_1fr] sm:gap-6">
+        <dt class="section-label pt-1"><%= t("pages.shared.value_#{value}") %></dt>
+        <dd class="text-muted"><%= t(".value_#{value}_text") %></dd>
+      </div>
+    <% end %>
+  </dl>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.principles_title') %></h2>
+    <ul class="mt-6 space-y-3">
+      <% t('.principles').each do |principle| %>
+        <li class="flex gap-3"><span class="text-leaf" aria-hidden="true">✳</span><span><%= principle %></span></li>
+      <% end %>
+    </ul>
+    <p class="mt-6"><%= link_to "#{t('.who_link')} →", who_we_are_path, class: "font-semibold" %></p>
+  </div>
+</section>

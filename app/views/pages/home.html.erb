@@ -1,4 +1,12 @@
 <% content_for :grid_word do %>NFTPLGAMS<% end %>
+<%
+  intents = {
+    "explore" => { icon: "◎", links: [ [ t('.go_projects'), projects_path ], [ t('.go_gatherings'), events_path ] ] },
+    "create" => { icon: "✳", links: [ [ t('.go_what_we_do'), what_we_do_path ], [ contact_label, contact_href ] ] },
+    "connect" => { icon: "♡", links: [ [ t('.go_gatherings'), events_path ], [ t('.go_community'), community_path ] ] },
+    "contribute" => { icon: "↗", links: [ [ t('.go_membership'), community_path(anchor: "membership") ], [ t('.go_giving_back'), community_path(anchor: "giving-back") ] ] }
+  }
+%>
 <% content_for :hero do %>
 <section class="relative mx-auto max-w-5xl px-6 pb-8 pt-10 sm:px-10 sm:pt-16">
   <!-- Doodles -->
@@ -7,14 +15,14 @@
 
   <!-- Hand-drawn welcoming hand -->
   <svg class="doodle absolute left-0 top-40 hidden w-44 text-forest lg:block"
-       viewBox="0 0 180 180" aria-label="A playful welcoming hand">
+       viewBox="0 0 180 180" aria-hidden="true">
     <path class="sketch" d="M12 140 L40 137 Q66 133 90 116 L119 102 Q132 96 128 88 Q125 80 114 84 L88 94 L114 76 Q125 69 119 62 Q115 56 106 61 L75 80 L98 58 Q107 50 101 44 Q95 38 86 45 L58 69 L73 48 Q80 39 74 34 Q68 28 61 36 L39 62 L12 96"/>
     <path class="sketch" d="M31 74 L24 88 M42 59 L38 74 M130 38 L145 22 M140 56 L161 51 M132 21 L134 9"/>
   </svg>
 
   <!-- Hand-drawn sprout -->
   <svg class="doodle absolute -right-4 top-[35rem] hidden w-28 text-forest lg:block"
-       viewBox="0 0 100 150" aria-label="A growing plant">
+       viewBox="0 0 100 150" aria-hidden="true">
     <path class="sketch" d="M48 140 Q52 99 48 62 M49 91 Q20 83 18 56 Q43 57 49 83 M50 70 Q51 35 79 21 Q84 49 52 68 M49 116 Q27 107 18 91 M20 12 L24 20 M9 29 L17 31 M76 5 L73 14 M91 28 L82 30"/>
   </svg>
 
@@ -22,192 +30,150 @@
   <div class="relative z-10 mx-auto max-w-2xl text-center">
     <p class="section-label mb-4"><%= t('.tagline') %></p>
     <h1 class="hand text-5xl font-bold leading-[1.05] tracking-tight sm:text-7xl">
-      <%= t('.hero_heading_html').html_safe %> <span class="relative inline-block">Playground<svg class="absolute -bottom-3 left-[4%] w-[94%] text-accent" viewBox="0 0 400 24" aria-hidden="true"><path d="M5 18 Q180 -2 395 9" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg></span>?
+      <%= t('.hero_heading_html') %> <span class="relative inline-block"><%= t('.hero_heading_end') %><svg class="absolute -bottom-3 left-[4%] w-[94%] text-accent" viewBox="0 0 400 24" aria-hidden="true"><path d="M5 18 Q180 -2 395 9" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></svg></span>
     </h1>
-    <p class="mx-auto mt-8 max-w-xl text-base leading-7 sm:text-lg">
-      <%= t('.hero_subtitle') %><br class="hidden sm:block">
-      <%= t('.hero_cta') %>
-    </p>
+    <p class="mx-auto mt-8 max-w-xl text-base leading-7 sm:text-lg"><%= t('.hero_subtitle') %></p>
+    <p class="hand mt-2 text-2xl"><%= t('.hero_art') %></p>
   </div>
 
-  <!-- Intent cards + form -->
-  <form id="welcome-form" class="relative z-10 mx-auto mt-12 max-w-2xl">
-    <fieldset>
-      <legend class="section-label mb-4 text-center">01 — <%= t('.pick_intent') %></legend>
-      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        <button type="button" class="intent-card" data-intent="Explore" aria-pressed="true">
-          <span class="flex items-center justify-between"><span class="text-lg font-bold"><%= t('.intent_explore') %></span><span class="text-2xl">◎</span></span>
-          <span class="mt-1 block text-sm text-muted"><%= t('.intent_explore_desc') %></span>
+  <!-- What brings you to the Playground? -->
+  <div class="relative z-10 mx-auto mt-12 max-w-2xl" data-controller="intent">
+    <h2 class="text-center"><%= t('.intent_question') %></h2>
+    <p class="section-label -mt-2 mb-4 text-center"><%= t('.pick_intent') %></p>
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      <% intents.each_with_index do |(intent, config), index| %>
+        <button type="button" class="intent-card" data-intent="<%= intent %>" aria-pressed="<%= index.zero? %>" aria-controls="intent-<%= intent %>"
+                data-intent-target="card" data-action="intent#select">
+          <span class="flex items-center justify-between"><span class="text-lg font-bold"><%= t(".intent_#{intent}") %></span><span class="text-2xl" aria-hidden="true"><%= config[:icon] %></span></span>
+          <span class="mt-1 block text-sm text-muted"><%= t(".intent_#{intent}_desc") %></span>
         </button>
-        <button type="button" class="intent-card" data-intent="Create" aria-pressed="false">
-          <span class="flex items-center justify-between"><span class="text-lg font-bold"><%= t('.intent_create') %></span><span class="text-2xl">✳</span></span>
-          <span class="mt-1 block text-sm text-muted"><%= t('.intent_create_desc') %></span>
-        </button>
-        <button type="button" class="intent-card" data-intent="Connect" aria-pressed="false">
-          <span class="flex items-center justify-between"><span class="text-lg font-bold"><%= t('.intent_connect') %></span><span class="text-2xl">♡</span></span>
-          <span class="mt-1 block text-sm text-muted"><%= t('.intent_connect_desc') %></span>
-        </button>
-        <button type="button" class="intent-card" data-intent="Contribute" aria-pressed="false">
-          <span class="flex items-center justify-between"><span class="text-lg font-bold"><%= t('.intent_contribute') %></span><span class="text-2xl">↗</span></span>
-          <span class="mt-1 block text-sm text-muted"><%= t('.intent_contribute_desc') %></span>
-        </button>
-      </div>
-    </fieldset>
-
-    <div class="mt-4">
-      <label for="custom-intention" class="sr-only"><%= t('.custom_label') %></label>
-      <input id="custom-intention" name="custom-intention" type="text" maxlength="240"
-        placeholder="<%= t('.custom_placeholder') %>"
-        class="w-full rounded-2xl border border-subtle bg-transparent px-5 py-4 text-sm placeholder:text-hint">
+      <% end %>
     </div>
 
     <div class="my-8 flex items-center gap-4" aria-hidden="true">
       <span class="h-px flex-1 bg-subtle"></span><span class="hand text-lg"><%= t('.and_then') %></span><span class="h-px flex-1 bg-subtle"></span>
     </div>
 
-    <div class="text-center">
-      <p class="section-label mb-2">02 — <%= t('.make_connection') %></p>
-      <h2 class="hand text-3xl font-bold sm:text-4xl"><%= t('.email_title') %></h2>
-      <p class="mt-2 text-sm text-muted"><%= t('.email_subtitle') %></p>
+    <div aria-live="polite">
+      <% intents.each_with_index do |(intent, config), index| %>
+        <div id="intent-<%= intent %>" class="text-center" data-intent="<%= intent %>" data-intent-target="panel" <%= "hidden" unless index.zero? %>>
+          <p class="hand text-3xl font-bold"><%= t(".intent_#{intent}_title") %></p>
+          <p class="mx-auto mt-2 max-w-lg text-muted"><%= t(".intent_#{intent}_text") %></p>
+          <div class="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <% config[:links].each_with_index do |(text, href), i| %>
+              <%= render 'layouts/button', text: text, href: href, style: (i.zero? ? "primary" : "secondary") %>
+            <% end %>
+          </div>
+        </div>
+      <% end %>
     </div>
-
-    <div class="mt-5 flex flex-col gap-3 sm:flex-row">
-      <label for="email" class="sr-only">Email</label>
-      <input id="email" name="email" type="email" autocomplete="email" required
-        placeholder="you@example.com"
-        class="min-w-0 flex-1 rounded-full border border-forest bg-white/70 px-6 py-4 text-base placeholder:text-hint">
-      <button id="submit-button" type="submit" class="btn-primary group">
-        <span id="button-label"><%= t('.lets_explore') %></span>
-        <span class="text-xl transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
-      </button>
-    </div>
-    <p id="feedback" class="mt-4 min-h-6 text-center text-sm" role="status" aria-live="polite"></p>
-    <p class="mt-1 text-center text-xs text-hint"><%= t('.agree_text') %></p>
-  </form>
+  </div>
 </section>
 <% end %>
 
-<!-- About the Playground -->
-<section class="py-12 text-center">
-  <h2 class="hand"><%= t('.about_title') %></h2>
-  <p class="mx-auto max-w-2xl text-muted"><%= t('.about_text_1') %></p>
-  <p class="mx-auto mt-4 max-w-2xl text-muted"><%= t('.about_text_2') %></p>
-  <div class="mt-6">
-    <%= link_to t('global.menu.learn_more'), what_we_do_path, class: "font-semibold" %>
+<!-- Nurture what wants to emerge -->
+<section class="py-12">
+  <div class="mx-auto grid max-w-4xl items-center gap-8 sm:grid-cols-[1fr_8rem]">
+    <div>
+      <p class="section-label mb-4"><%= t('.philosophy_label') %></p>
+      <h2 class="hand"><%= t('.philosophy_title') %></h2>
+      <p class="text-muted"><%= t('.philosophy_text_1') %></p>
+      <p class="mt-4 text-muted"><%= t('.philosophy_text_2') %></p>
+      <div class="mt-6"><%= link_to "#{t('.philosophy_link')} →", how_we_work_path, class: "font-semibold" %></div>
+    </div>
+    <svg class="mx-auto hidden w-28 text-forest sm:block" viewBox="0 0 100 150" aria-hidden="true">
+      <path class="sketch" d="M10 140 Q50 128 90 140 M48 138 Q52 99 48 62 M49 91 Q20 83 18 56 Q43 57 49 83 M50 70 Q51 35 79 21 Q84 49 52 68"/>
+      <circle cx="80" cy="14" r="7" fill="#d9e94b"/>
+    </svg>
   </div>
 </section>
 
-<!-- Current Projects -->
+<!-- Three playgrounds -->
 <section class="py-12">
-  <h2 class="hand text-center"><%= t('.projects_title') %></h2>
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('.playgrounds_title') %></h2>
+    <p class="text-muted"><%= t('.playgrounds_subtitle') %></p>
+  </div>
+  <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+    <% { "personal" => "♡", "organizational" => "✳", "collective" => "◎" }.each do |key, icon| %>
+      <%= link_to what_we_do_path(anchor: key), class: "intent-card block hover:no-underline" do %>
+        <span class="flex items-center justify-between">
+          <h3 class="mb-0 text-lg font-bold"><%= t("pages.shared.#{key}") %></h3>
+          <span class="text-2xl" aria-hidden="true"><%= icon %></span>
+        </span>
+        <p class="mt-2 text-sm text-muted"><%= t(".#{key}_text") %></p>
+        <span class="mt-2 inline-flex items-center gap-1 text-sm font-bold"><%= t('.read_more') %> <span aria-hidden="true">→</span></span>
+      <% end %>
+    <% end %>
+  </div>
+</section>
+
+<!-- Head, Heart & Hara -->
+<section class="py-12">
+  <div class="mx-auto grid max-w-4xl items-center gap-10 md:grid-cols-2">
+    <%= render 'head_heart_hara' %>
+    <div>
+      <p class="section-label mb-4"><%= t('.hhh_label') %></p>
+      <h2 class="hand"><%= t('pages.shared.hhh_title') %></h2>
+      <p class="text-muted"><%= t('.hhh_text') %></p>
+      <div class="mt-6"><%= link_to "#{t('.hhh_link')} →", how_we_work_path(anchor: "head-heart-hara"), class: "font-semibold" %></div>
+    </div>
+  </div>
+</section>
+
+<!-- What grows here -->
+<section class="py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('.grows_title') %></h2>
+    <p class="text-muted"><%= t('.grows_subtitle') %></p>
+  </div>
   <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
     <div class="intent-card">
-      <span class="flex items-center justify-between">
-        <h3 class="text-lg font-bold"><%= t('.project_nft_museum') %></h3>
-        <span class="text-2xl">✳</span>
-      </span>
-      <p class="mt-2 text-sm text-muted"><%= t('.project_nft_museum_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.explore_btn'), href: now_path, size: "small" %>
-      </div>
+      <h3 class="text-lg font-bold"><%= t('pages.shared.project_nft_museum') %></h3>
+      <p class="mt-2 text-sm text-muted"><%= t('pages.shared.project_nft_museum_desc') %></p>
+      <div class="mt-4"><%= render 'layouts/button', text: t('.read_story'), href: stories_path, size: "small" %></div>
     </div>
-
     <div class="intent-card">
-      <span class="flex items-center justify-between">
-        <h3 class="text-lg font-bold"><%= t('.project_cosmolocal') %></h3>
-        <span class="text-2xl">◎</span>
-      </span>
-      <p class="mt-2 text-sm text-muted"><%= t('.project_cosmolocal_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.explore_btn'), href: "https://cosmolocal.space/", size: "small" %>
-      </div>
+      <h3 class="text-lg font-bold"><%= t('pages.shared.project_cosmolocal') %></h3>
+      <p class="mt-2 text-sm text-muted"><%= t('pages.shared.project_cosmolocal_desc') %></p>
+      <div class="mt-4"><%= render 'layouts/button', text: "cosmolocal.space", href: "https://cosmolocal.space/", size: "small" %></div>
     </div>
-
     <div class="intent-card">
-      <span class="flex items-center justify-between">
-        <h3 class="text-lg font-bold"><%= t('.project_entrepreneurs') %></h3>
-        <span class="text-2xl">↗</span>
-      </span>
-      <p class="mt-2 text-sm text-muted"><%= t('.project_entrepreneurs_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.explore_btn'), href: now_path, size: "small" %>
-      </div>
+      <h3 class="text-lg font-bold"><%= t('pages.shared.project_entrepreneurs') %></h3>
+      <p class="mt-2 text-sm text-muted"><%= t('pages.shared.project_entrepreneurs_desc') %></p>
+      <div class="mt-4"><%= render 'layouts/button', text: t('.more_projects'), href: projects_path, size: "small" %></div>
     </div>
   </div>
 </section>
 
-<!-- Get Involved -->
-<section class="py-12 text-center">
-  <h2 class="hand"><%= t('.get_involved_title') %></h2>
-  <p class="mx-auto max-w-xl text-muted"><%= t('.get_involved_text') %></p>
-  <div class="mt-8">
-    <%= render 'layouts/button', text: t('.join_playground'), href: get_involved_path %>
-  </div>
-</section>
-
-<!-- Stories & Podcasts -->
+<!-- Community & membership -->
 <section class="py-12">
-  <h2 class="hand text-center"><%= t('.stories_title') %></h2>
-  <p class="mx-auto mb-8 max-w-xl text-center text-muted"><%= t('.stories_subtitle') %></p>
-  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
-    <div class="intent-card">
-      <h3 class="text-lg font-bold"><%= t('.story_nima') %></h3>
-      <p class="mt-2 text-sm text-muted"><%= t('.story_nima_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.read_story'), href: now_path, size: "small" %>
-      </div>
-    </div>
-
-    <div class="intent-card">
-      <h3 class="text-lg font-bold"><%= t('.story_daos') %></h3>
-      <p class="mt-2 text-sm text-muted"><%= t('.story_daos_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.listen_podcast'), href: now_path, size: "small" %>
-      </div>
-    </div>
-
-    <div class="intent-card">
-      <h3 class="text-lg font-bold"><%= t('.story_cosmolocal') %></h3>
-      <p class="mt-2 text-sm text-muted"><%= t('.story_cosmolocal_desc') %></p>
-      <div class="mt-4">
-        <%= render 'layouts/button', text: t('.read_story'), href: now_path, size: "small" %>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Community Voices -->
-<section class="py-12">
-  <div class="mx-auto max-w-3xl text-center">
-    <h2 class="hand"><%= t('.voices_title') %></h2>
-    <div class="mt-6 space-y-8">
-      <div>
-        <p class="hand text-xl italic"><%= t('.voice_1') %></p>
-        <p class="mt-2 text-sm text-muted"><%= t('.voice_1_by') %></p>
-      </div>
-      <div>
-        <p class="hand text-xl italic"><%= t('.voice_2') %></p>
-        <p class="mt-2 text-sm text-muted"><%= t('.voice_2_by') %></p>
-      </div>
-      <div>
-        <p class="hand text-xl italic"><%= t('.voice_3') %></p>
-        <p class="mt-2 text-sm text-muted"><%= t('.voice_3_by') %></p>
-      </div>
+  <div class="rounded-3xl bg-forest px-6 py-12 text-center text-white sm:px-12">
+    <p class="section-label mb-4 text-accent"><%= t('.community_label') %></p>
+    <h2 class="hand text-white"><%= t('.community_title') %></h2>
+    <p class="mx-auto max-w-xl text-white/85"><%= t('.community_text') %></p>
+    <p class="mx-auto mt-4 max-w-xl text-base text-white/70"><%= t('.community_reciprocity') %></p>
+    <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <%= link_to community_path(anchor: "membership"), class: "btn-primary group !bg-accent !text-forest" do %>
+        <span><%= t('.community_cta') %></span><span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+      <% end %>
+      <%= link_to t('.go_gatherings'), events_path, class: "btn-secondary !border-white !text-white hover:!bg-white hover:!text-forest" %>
     </div>
   </div>
 </section>
 
 <!-- Values -->
 <section class="py-12">
-  <div class="mx-auto grid max-w-5xl grid-cols-2 gap-x-6 gap-y-10 text-center sm:grid-cols-5 sm:gap-8" aria-label="Playground values">
+  <h2 class="hand text-center"><%= t('.values_title') %></h2>
+  <div class="mx-auto mt-8 grid max-w-5xl grid-cols-2 gap-x-6 gap-y-10 text-center sm:grid-cols-5 sm:gap-8">
 
     <article>
       <svg class="mx-auto h-14 w-14" viewBox="0 0 60 60" aria-hidden="true">
         <path class="sketch" d="M30 9 Q18 10 18 21 Q18 29 30 30 Q42 29 42 21 Q42 10 30 9 M30 30 L20 50 M30 30 L40 50 M10 18 L5 14 M50 18 L55 14"/>
         <path d="M24 15 Q21 22 29 25" fill="none" stroke="#80d455" stroke-width="5" stroke-linecap="round"/>
       </svg>
-      <h3 class="section-label mt-3"><%= t('.value_freedom') %></h3>
-      <p class="mt-2 text-sm leading-5 text-muted"><%= t('.value_freedom_desc') %></p>
+      <h3 class="section-label mt-3"><%= t('pages.shared.value_freedom') %></h3>
+      <p class="mt-2 text-sm leading-5 text-muted"><%= t('pages.shared.value_freedom_desc') %></p>
     </article>
 
     <article>
@@ -216,8 +182,8 @@
         <circle cx="30" cy="30" r="9" class="sketch"/>
         <path d="M30 5 V2 M12 12 L9 9 M48 12 L51 9" stroke="#c8cb43" stroke-width="4" stroke-linecap="round"/>
       </svg>
-      <h3 class="section-label mt-3"><%= t('.value_curiosity') %></h3>
-      <p class="mt-2 text-sm leading-5 text-muted"><%= t('.value_curiosity_desc') %></p>
+      <h3 class="section-label mt-3"><%= t('pages.shared.value_curiosity') %></h3>
+      <p class="mt-2 text-sm leading-5 text-muted"><%= t('pages.shared.value_curiosity_desc') %></p>
     </article>
 
     <article>
@@ -225,16 +191,16 @@
         <path d="M30 51 S5 35 9 19 Q13 5 27 17 L30 21 L34 16 Q49 7 53 21 Q57 35 30 51 Z" fill="#e7e76b" stroke="#064e3b" stroke-width="3"/>
         <path class="sketch" d="M18 29 L26 37 L42 19"/>
       </svg>
-      <h3 class="section-label mt-3"><%= t('.value_welcome') %></h3>
-      <p class="mt-2 text-sm leading-5 text-muted"><%= t('.value_welcome_desc') %></p>
+      <h3 class="section-label mt-3"><%= t('pages.shared.value_welcome') %></h3>
+      <p class="mt-2 text-sm leading-5 text-muted"><%= t('pages.shared.value_welcome_desc') %></p>
     </article>
 
     <article>
       <svg class="mx-auto h-14 w-14" viewBox="0 0 60 60" aria-hidden="true">
         <path class="sketch" d="M6 22 Q18 7 30 22 T54 22 M6 31 Q18 16 30 31 T54 31 M6 40 Q18 25 30 40 T54 40 M15 15 L11 10 M45 45 L49 50 M30 9 V4"/>
       </svg>
-      <h3 class="section-label mt-3"><%= t('.value_meeting') %></h3>
-      <p class="mt-2 text-sm leading-5 text-muted"><%= t('.value_meeting_desc') %></p>
+      <h3 class="section-label mt-3"><%= t('pages.shared.value_meeting') %></h3>
+      <p class="mt-2 text-sm leading-5 text-muted"><%= t('pages.shared.value_meeting_desc') %></p>
     </article>
 
     <article>
@@ -242,42 +208,10 @@
         <path d="M30 54 V28 M30 37 Q9 35 11 13 Q28 14 30 32 M30 29 Q32 7 50 7 Q51 26 30 29" fill="none" stroke="#064e3b" stroke-width="3.5" stroke-linecap="round"/>
         <path d="M30 54 V28 M30 37 Q9 35 11 13 Q28 14 30 32 M30 29 Q32 7 50 7 Q51 26 30 29" fill="none" stroke="#80d455" stroke-width="2" stroke-linecap="round"/>
       </svg>
-      <h3 class="section-label mt-3"><%= t('.value_meaning') %></h3>
-      <p class="mt-2 text-sm leading-5 text-muted"><%= t('.value_meaning_desc') %></p>
+      <h3 class="section-label mt-3"><%= t('pages.shared.value_meaning') %></h3>
+      <p class="mt-2 text-sm leading-5 text-muted"><%= t('pages.shared.value_meaning_desc') %></p>
     </article>
 
   </div>
+  <p class="mt-8 text-center"><%= link_to "#{t('.values_link')} →", about_path(anchor: "values"), class: "font-semibold" %></p>
 </section>
-
-<script>
-  const cards = [...document.querySelectorAll("[data-intent]")];
-  const buttonLabel = document.getElementById("button-label");
-  const form = document.getElementById("welcome-form");
-  const feedback = document.getElementById("feedback");
-  const labels = {
-    Explore: "<%= t('.lets_explore') %>",
-    Create: "<%= t('.lets_create') %>",
-    Connect: "<%= t('.lets_connect') %>",
-    Contribute: "<%= t('.lets_contribute') %>"
-  };
-  let selectedIntent = "Explore";
-
-  cards.forEach(card => {
-    card.addEventListener("click", () => {
-      selectedIntent = card.dataset.intent;
-      cards.forEach(item => item.setAttribute("aria-pressed", String(item === card)));
-      if (buttonLabel) buttonLabel.textContent = labels[selectedIntent];
-      if (feedback) feedback.textContent = "";
-    });
-  });
-
-  if (form) {
-    form.addEventListener("submit", event => {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      const email = document.getElementById("email").value.trim();
-      const custom = document.getElementById("custom-intention").value.trim();
-      if (feedback) feedback.textContent = `Lovely. Your intention is "${custom || selectedIntent}". We'll send a link to ${email}.`;
-    });
-  }
-</script>

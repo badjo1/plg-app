@@ -1,0 +1,114 @@
+<% content_for :grid_word do %>COMMUNITY<% end %>
+<% content_for :title, t('.meta_title') %>
+<% content_for :description, t('.meta_description') %>
+<% membership_forms = t('.membership_forms', default: []) %>
+
+<%= render 'intro', label: t('.label'), title: t('.title'), subtitle: t('.subtitle') %>
+
+<section class="py-8">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.what_title') %></h2>
+    <p><%= t('.what_text_1') %></p>
+    <p><%= t('.what_text_2') %></p>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.why_title') %></h2>
+    <p><%= t('.why_text_1') %></p>
+    <p><%= t('.why_text_2') %></p>
+    <p class="hand mt-8 text-center text-2xl"><%= t('.why_quote') %></p>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+    <% %w[receive give].each do |key| %>
+      <div class="intent-card hover:!transform-none">
+        <h2 class="hand text-2xl sm:text-3xl"><%= t(".#{key}_title") %></h2>
+        <ul class="space-y-2 text-base text-muted">
+          <% t(".#{key}_items").each do |item| %>
+            <li class="flex gap-2"><span class="text-leaf" aria-hidden="true">✳</span><span><%= item %></span></li>
+          <% end %>
+        </ul>
+      </div>
+    <% end %>
+  </div>
+</section>
+
+<section id="membership" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <p class="section-label mb-4"><%= t('.membership_label') %></p>
+    <h2 class="hand"><%= t('.membership_title') %></h2>
+    <p class="text-muted"><%= t('.membership_text') %></p>
+  </div>
+  <% if membership_forms.any? %>
+    <div class="mt-8 grid gap-4 <%= { 1 => "md:grid-cols-1", 2 => "md:grid-cols-2" }.fetch(membership_forms.size, "md:grid-cols-3") %>">
+      <% membership_forms.each do |form| %>
+        <div class="intent-card hover:!transform-none">
+          <h3 class="text-lg font-bold"><%= form[:name] %></h3>
+          <p class="text-base text-muted"><%= form[:text] %></p>
+        </div>
+      <% end %>
+    </div>
+  <% else %>
+    <div class="mx-auto mt-8 max-w-2xl rounded-2xl border border-dashed border-forest bg-soft p-6 text-center">
+      <p class="hand text-2xl"><%= t('.membership_forming_title') %></p>
+      <p class="text-base text-muted"><%= t('.membership_forming_text') %></p>
+    </div>
+  <% end %>
+</section>
+
+<section id="giving-back" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('.reciprocity_title') %></h2>
+    <p class="text-muted"><%= t('.reciprocity_intro') %></p>
+  </div>
+  <div class="mx-auto mt-8 grid max-w-4xl items-center gap-4 md:grid-cols-[1fr_auto_1fr]">
+    <div class="intent-card hover:!transform-none">
+      <h3 class="text-lg font-bold"><%= t('.commercial_title') %></h3>
+      <p class="text-base text-muted"><%= t('.commercial_text') %></p>
+    </div>
+    <div class="hand text-center text-4xl" aria-hidden="true">⇄</div>
+    <div class="intent-card hover:!transform-none">
+      <h3 class="text-lg font-bold"><%= t('.community_title') %></h3>
+      <p class="text-base text-muted"><%= t('.community_text') %></p>
+    </div>
+  </div>
+  <p class="mx-auto mt-8 max-w-2xl text-center text-base text-muted"><%= t('.reciprocity_note') %></p>
+</section>
+
+<section id="join" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.join_title') %></h2>
+    <ol class="mt-6 space-y-4">
+      <% t('.join_steps').each_with_index do |step, index| %>
+        <li class="intent-card flex gap-4 hover:!transform-none">
+          <span class="hand text-3xl font-bold text-leaf" aria-hidden="true"><%= index + 1 %></span>
+          <span><strong class="block"><%= step[:title] %></strong><span class="text-base text-muted"><%= step[:text] %></span></span>
+        </li>
+      <% end %>
+    </ol>
+    <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <%= render 'layouts/button', text: t('.join_gatherings'), href: events_path %>
+      <% if Rails.configuration.x.contact_email %>
+        <%= render 'layouts/button', text: contact_label, href: contact_href, style: "secondary" %>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl rounded-2xl border border-subtle p-6">
+    <p class="section-label mb-2"><%= t('.history_label') %></p>
+    <h2 class="hand text-2xl sm:text-3xl"><%= t('.history_title') %></h2>
+    <p class="text-base text-muted"><%= t('.history_text') %></p>
+    <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+      <li><%= link_to t('.history_keypass'), members_path %></li>
+      <li><%= link_to t('.history_governance'), governance_path %></li>
+      <li><%= link_to t('.history_token'), token_path %></li>
+      <li><%= link_to t('.history_networks'), communities_path %></li>
+    </ul>
+  </div>
+</section>
