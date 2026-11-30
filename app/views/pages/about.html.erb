@@ -22,17 +22,31 @@
   </div>
 </section>
 
+<section id="initiator" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl">
+    <p class="section-label mb-4 text-center"><%= t('.initiator_label') %></p>
+    <h2 class="hand text-center"><%= t('.initiator_name') %></h2>
+    <p class="font-bold"><%= t('.initiator_lead') %></p>
+    <% t('.initiator_paragraphs').each do |paragraph| %>
+      <p><%= paragraph %></p>
+    <% end %>
+    <p class="hand mt-8 text-center text-2xl"><%= t('.initiator_belief') %></p>
+    <p class="mt-6 text-base text-muted"><%= t('.initiator_enterprise') %></p>
+  </div>
+
+  <div class="mx-auto mt-10 max-w-2xl rounded-2xl bg-soft p-6 sm:p-8">
+    <h3 class="hand text-2xl"><%= t('.inspires_title') %></h3>
+    <% t('.inspires_paragraphs').each do |paragraph| %>
+      <p class="text-base"><%= paragraph.html_safe %></p>
+    <% end %>
+  </div>
+</section>
+
 <section id="partners" class="scroll-mt-8 py-12">
-  <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
-    <div class="intent-card hover:!transform-none">
-      <h2 class="hand text-2xl sm:text-3xl"><%= t('.initiator_title') %></h2>
-      <p class="text-base text-muted"><%= t('.initiator_text') %></p>
-    </div>
-    <div class="intent-card hover:!transform-none">
-      <h2 class="hand text-2xl sm:text-3xl"><%= t('.partners_title') %></h2>
-      <p class="text-base text-muted"><%= t('.partners_text') %></p>
-      <div class="mt-4"><%= render 'layouts/button', text: contact_label, href: contact_href, size: "small" %></div>
-    </div>
+  <div class="intent-card mx-auto max-w-2xl hover:!transform-none">
+    <h2 class="hand text-2xl sm:text-3xl"><%= t('.partners_title') %></h2>
+    <p class="text-base text-muted"><%= t('.partners_text') %></p>
+    <div class="mt-4"><%= render 'layouts/button', text: contact_label, href: contact_href, size: "small" %></div>
   </div>
 </section>
 

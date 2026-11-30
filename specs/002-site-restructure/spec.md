@@ -39,12 +39,12 @@ De site beschrijft Playground nog als NFT/Web3-plek (KeyPass, DAO, PLG-token, Wa
 ## Bewuste keuzes
 
 - **Geen nieuwe backend**: membership-vormen worden uit `pages.community.membership_forms` (YAML-lijst) gerenderd; leeg = "wordt samen vormgegeven". Contactadres via `config.x.contact_email`; zolang leeg verwijst contact naar de gatherings op Luma.
-- **Geen verzonnen feiten**: geen prijzen, percentages, ledenaantallen, partners of quotes. Initiatiefnemer zonder naam tot die is aangeleverd.
+- **Geen verzonnen feiten**: geen prijzen, percentages, ledenaantallen, partners of quotes. Initiatiefnemer: Bart Bloemers (bio aangeleverd).
 - **Commercieel vs. community**: de onderneming is van de initiatiefnemer; partners sluiten per project aan; waarde kán terugvloeien naar de community — als intentie, niet als toezegging.
 
 ## Open punten (aan te leveren)
 
-1. Naam + korte bio initiatiefnemer (`pages.about.initiator_*`).
+1. ~~Naam + korte bio initiatiefnemer~~ — aangeleverd (Bart Bloemers, `pages.about.initiator_*`).
 2. Contact-e-mailadres (`config.x.contact_email`).
 3. Eerste membership-vormen zodra vastgesteld (`pages.community.membership_forms`).
 4. NL-vertaling van het essay "Playing the future" (nu alleen EN).

@@ -54,4 +54,12 @@ class SiteStructureTest < ActionDispatch::IntegrationTest
       assert_select "aside[role=note]", /earlier experiment/
     end
   end
+
+  test "about introduces the initiator in both languages" do
+    get about_path
+    assert_select "#initiator h2", "Bart Bloemers"
+    assert_select "#initiator em", "As It Is in Heaven"
+    get about_path(locale: :nl)
+    assert_select "#initiator", /niet vóór elkaar, maar mét elkaar/
+  end
 end

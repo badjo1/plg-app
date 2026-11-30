@@ -166,7 +166,7 @@ en:
         - Developing and realising projects
       partners_title: Partners
       partners_text: "Partners can join per project or activity — bringing their own knowledge, network or craft. We like to work that way: open, and shaped around what the project needs."
-      partners_link: About the initiator & partners
+      partners_link: About Bart & partners
     how_we_work:
       meta_title: How we work
       meta_description: "The art of making things happen: Head, Heart & Hara, contact and attunement, co-creation and room for what wants to emerge."
@@ -301,8 +301,20 @@ en:
       background_text_1: "Playground started as the NFT Playground in the Walenweeshuis in Amsterdam (2022–2025): a living lab for digital art, technology and community. Exhibitions, gatherings, workshops and experiments with new forms of ownership and governance."
       background_text_2: "What remained after that chapter is not a building, but a way of looking and working: bringing people, ideas and possibilities together, and nurturing what wants to emerge. Today that applies to people, organisations and communities alike."
       background_link: Three years in the Walenweeshuis
-      initiator_title: The initiator
-      initiator_text: "Playground is an enterprise of its initiator, who connects technology and innovation with body-oriented work and community building. The commercial work — for people and organisations — is carried out from this enterprise."
+      initiator_label: The initiator
+      initiator_name: Bart Bloemers
+      initiator_lead: "Bart Bloemers (1970) is an initiator, entrepreneur and connector. His work moves where technology, art, personal development and new forms of collaboration meet."
+      initiator_paragraphs:
+        - "Over the years he has explored different worlds and connected them — from internet entrepreneurship and digital innovation to shiatsu and body awareness. He was at the root of Shiatsu Centrum Amsterdam and HOF20, among others, and initiated projects in which art, technology and encounter come together."
+        - "What drives him is the space between people and ideas. The conviction that there is often a lot of potential already present, but that it needs the right attention, connection and room to flourish."
+        - "He loves to pioneer, to explore new possibilities and to bring together people from different backgrounds. Not by drawing everything up in advance, but by creating an environment in which people can discover, contribute and make something happen together."
+        - "The world is changing all the time. Bart sees those changes not only as challenges, but above all as invitations to think differently, to work together and to develop new perspectives."
+      initiator_belief: "We don't make the future for each other, but with each other."
+      initiator_enterprise: "Playground is Bart's enterprise. The commercial work — for people and organisations — is carried out from here, with partners joining per project."
+      inspires_title: What inspires me
+      inspires_paragraphs:
+        - "You might get to know me as someone who likes to explore new paths. Walking among the pilgrims in Santiago de Compostela, getting lost in the monumental works of Richard Serra, lying on a futon under the hands of a shiatsu therapist, or moved by the music and humanity of <em>As It Is in Heaven</em>."
+        - "I'm curious about what moves people, what connects us, and what can emerge when we truly meet."
       partners_title: Partners
       partners_text: "Partners can join per project or activity. That way every project gets the people and knowledge it needs, without everything having to be fixed in one organisation. Would you like to work together?"
       values_title: Values
