@@ -1,4 +1,5 @@
 <% content_for :grid_word do %>INSPIRING<% end %>
+<% content_for :title, t('.title') %>
 
 <section class="py-12">
   <div class="mx-auto max-w-3xl text-center">
@@ -78,6 +79,6 @@
   <h2 class="hand"><%= t('.cta_title') %></h2>
   <p class="mx-auto mt-4 max-w-lg text-muted"><%= t('.cta_text') %></p>
   <div class="mt-8">
-    <%= render 'layouts/button', text: t('.cta_button'), href: get_involved_path %>
+    <%= render 'layouts/button', text: t('.cta_button'), href: community_path %>
   </div>
 </section>

@@ -6,31 +6,32 @@
     </div>
 
     <div>
-      <h3 class="mb-3 text-sm font-bold uppercase tracking-widest text-accent"><%= t 'global.footer.about_us' %></h3>
-      <ul class="space-y-1 text-sm">
-        <li><%= link_to t('global.footer.who_we_are'), who_we_are_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.what_we_do'), what_we_do_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.vision'), vision_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.privacy'), privacy_path, class: "text-white hover:text-accent" %></li>
-      </ul>
-    </div>
-
-    <div>
       <h3 class="mb-3 text-sm font-bold uppercase tracking-widest text-accent">Playground</h3>
       <ul class="space-y-1 text-sm">
-        <li><%= link_to t('global.footer.here_and_now'), now_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.get_involved'), get_involved_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.explore'), explore_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.communities'), communities_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.what_we_do'), what_we_do_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.how_we_work'), how_we_work_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.projects'), projects_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.about'), about_path, class: "text-white hover:text-accent" %></li>
       </ul>
     </div>
 
     <div>
-      <h3 class="mb-3 text-sm font-bold uppercase tracking-widest text-accent">Community</h3>
+      <h3 class="mb-3 text-sm font-bold uppercase tracking-widest text-accent"><%= t('global.footer.community') %></h3>
       <ul class="space-y-1 text-sm">
-        <li><%= link_to t('global.footer.key_holders'), members_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.governance'), governance_path, class: "text-white hover:text-accent" %></li>
-        <li><%= link_to t('global.footer.token'), token_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.community'), community_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.menu.become_member'), community_path(anchor: "membership"), class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.footer.gatherings'), events_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.footer.networks'), communities_path, class: "text-white hover:text-accent" %></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="mb-3 text-sm font-bold uppercase tracking-widest text-accent"><%= t('global.footer.read_more') %></h3>
+      <ul class="space-y-1 text-sm">
+        <li><%= link_to t('global.footer.vision'), vision_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.footer.who_we_are'), who_we_are_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.footer.stories'), stories_path, class: "text-white hover:text-accent" %></li>
+        <li><%= link_to t('global.footer.privacy'), privacy_path, class: "text-white hover:text-accent" %></li>
       </ul>
     </div>
   </div>
@@ -42,5 +43,6 @@
   </div>
 
   <p class="hand mt-1 text-2xl text-accent">~ <%= t('global.footer.tagline') %> ~</p>
+  <p class="mt-2 text-sm text-white/80"><%= t('global.footer.subline') %></p>
   <p class="mt-2 text-xs text-white/60">&copy; <%= Date.today.year %> www.playground.amsterdam</p>
 </div>

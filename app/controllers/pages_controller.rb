@@ -3,13 +3,22 @@ class PagesController < ApplicationController
 	def home
 	end
 
-	def get_involved
+	def what_we_do
 	end
 
-	def start_a_project
+	def how_we_work
 	end
 
-	def explore
+	def community
+	end
+
+	def projects
+	end
+
+	def about
+	end
+
+	def playing_the_future
 	end
 
 	def communities
@@ -25,9 +34,6 @@ class PagesController < ApplicationController
 	end
 
 	def who_we_are
-	end
-
-	def what_we_do
 	end
 
 	def vision

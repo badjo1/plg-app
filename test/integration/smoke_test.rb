@@ -3,12 +3,13 @@ require "test_helper"
 class SmokeTest < ActionDispatch::IntegrationTest
   PUBLIC_PAGES = %w[
     /
-    /who-we-are
     /what-we-do
-    /get-involved
-    /explore
-    /start-a-project
-    /now
+    /how-we-work
+    /community
+    /projects
+    /about
+    /playing-the-future
+    /who-we-are
     /stories
     /events
     /communities
@@ -32,6 +33,14 @@ class SmokeTest < ActionDispatch::IntegrationTest
     "/current-exhibition" => "https://luma.com/dxonvsdf"
   }.freeze
 
+  # Pages folded into the new structure redirect permanently, keeping the locale
+  FOLDED_PAGES = {
+    "/get-involved" => "/community",
+    "/explore" => "/projects",
+    "/now" => "/projects",
+    "/start-a-project" => "/what-we-do"
+  }.freeze
+
   AUTH_PAGES = %w[/session/new /passwords/new].freeze
 
   def self.localized(path, prefix)
@@ -50,6 +59,17 @@ class SmokeTest < ActionDispatch::IntegrationTest
           assert_response :success
           assert_equal (prefix.delete("/").presence || "en"), response.headers["content-language"].to_s
           assert_select "html[lang=?]", prefix.delete("/").presence || "en"
+        end
+      end
+    end
+
+    LOCALE_PREFIXES.each do |prefix|
+      FOLDED_PAGES.each do |path, target|
+        test "#{state}: GET #{prefix}#{path} redirects to #{prefix}#{target}" do
+          sign_in_as users(:one) if signed_in
+          get "#{prefix}#{path}"
+          assert_response :moved_permanently
+          assert_redirected_to "http://www.example.com#{prefix}#{target}"
         end
       end
     end

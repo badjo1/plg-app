@@ -19,9 +19,9 @@ class LocaleSwitchTest < ApplicationSystemTestCase
 
   test "navigation links keep the chosen locale" do
     visit root_path(locale: :nl)
-    within("header nav") { click_on I18n.t("global.menu.Events", locale: :nl) }
+    within("header nav") { click_on I18n.t("global.menu.community", locale: :nl) }
 
-    assert_current_path events_path(locale: :nl)
+    assert_current_path community_path(locale: :nl)
     assert_selector "html[lang=nl]", visible: false
   end
 end

@@ -29,15 +29,28 @@ Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
 
   
+  # Old pages folded into the new structure keep working, within the visitor's locale
+  localized_redirect = ->(path) { redirect { |params, _| [ params[:locale], path ].compact.join("/").prepend("/") } }
+
   scope "(:locale)", locale: /#{I18n.available_locales.join("|")}/ do
     get :maisonscript, to: "maison_script#index"
-    get "who-we-are", to: "pages#who_we_are", as: "who_we_are"
+
+    # Main structure
     get "what-we-do", to: "pages#what_we_do", as: "what_we_do"
-    get "get-involved", to: "pages#get_involved", as: "get_involved"
-    get "explore", to: "pages#explore", as: "explore"
-    get "start-a-project", to: "pages#start_a_project", as: "start_a_project"
-    get :now, to: "pages#now", as: "now"
+    get "how-we-work", to: "pages#how_we_work", as: "how_we_work"
+    get :community, to: "pages#community", as: "community"
+    get :projects, to: "pages#projects", as: "projects"
+    get :about, to: "pages#about", as: "about"
+
+    # Deeper pages
+    get "who-we-are", to: "pages#who_we_are", as: "who_we_are"
+    get "playing-the-future", to: "pages#playing_the_future", as: "playing_the_future"
     get :stories, to: "pages#stories", as: "stories"
+
+    get "get-involved", to: localized_redirect.("community"), as: "get_involved"
+    get "explore", to: localized_redirect.("projects"), as: "explore"
+    get :now, to: localized_redirect.("projects"), as: "now"
+    get "start-a-project", to: localized_redirect.("what-we-do"), as: "start_a_project"
     get :events, to: "pages#events", as: "events" 
     get "communities", to: "pages#communities", as: "communities"
     get :vision, to: "pages#vision", as: "vision"

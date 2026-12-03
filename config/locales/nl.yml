@@ -2,89 +2,54 @@ nl:
   locales:
     en: English
   global:
+    skip_to_content: Naar de inhoud
+    meta:
+      tagline: The art of making things happen
+      description: "Playground Amsterdam helpt mensen, organisaties en communities om dingen waar te maken — door mensen, ideeën en mogelijkheden bij elkaar te brengen, en ruimte te geven aan wat wil ontstaan."
+    contact:
+      email: Neem contact op
+      gathering: Ontmoet ons op een bijeenkomst
     footer:
-      about_us: Over ons
+      community: Community
+      gatherings: Bijeenkomsten
+      networks: Netwerken
+      read_more: Verder lezen
       who_we_are: Wie we zijn
-      what_we_do: Wat we doen
       vision: Visie
+      stories: Drie jaar in het Walenweeshuis
       privacy: Privacy
-      here_and_now: Hier en Nu
-      get_involved: Doe mee
-      explore: Ontdek
-      communities: Communities
-      key_holders: Sleutelhouders
-      governance: Governance
-      token: Token
       tagline: maak ruimte voor wat komt
+      subline: The art of making things happen.
     forms:
       submit: BEWAAR
     menu:
+      label: Hoofdnavigatie
+      toggle: Menu openen of sluiten
       home: Home
-      stories: Verhalen
-      Events: Evenementen
-      podcast: Podcast
-      calendar: Kijk in de agenda
-      contact: Contact
-      learn_more: Meer ontdekken
+      what_we_do: Wat we doen
+      how_we_work: Hoe we werken
+      community: De Community
+      projects: Projecten & Verhalen
+      about: Over ons
+      become_member: Word member
       login: Inloggen
       logout: Uitloggen
   pages:
-    home:
-      tagline: Een ruimte waar ideeën tot leven komen
-      hero_heading_html: "Wat brengt jou<br>naar de"
-      hero_subtitle: Volg je nieuwsgierigheid. Breng een idee. Ontmoet iemand onverwachts.
-      hero_cta: "Je hebt geen plan nodig — alleen een intentie."
-      pick_intent: Kies wat goed voelt
-      intent_explore: Ontdekken
-      intent_explore_desc: Ik ben nieuwsgierig. Laat me rondkijken.
-      intent_create: Creëren
-      intent_create_desc: Ik heb een idee om mee te spelen.
-      intent_connect: Verbinden
-      intent_connect_desc: Ik ben hier voor mensen en vonken.
-      intent_contribute: Bijdragen
-      intent_contribute_desc: Ik heb iets om te delen.
-      custom_label: Of vertel het in je eigen woorden
-      custom_placeholder: "Of vertel het in je eigen woorden…"
-      and_then: "en dan…"
-      make_connection: Maak verbinding
-      email_title: Je e-mail is je sleutel.
-      email_subtitle: Geen wachtwoord. Geen gedoe. Gewoon een weg terug.
-      lets_explore: Laten we ontdekken
-      lets_create: Laten we creëren
-      lets_connect: Laten we verbinden
-      lets_contribute: Laten we bijdragen
-      agree_text: Door verder te gaan, stem je in om gecontacteerd te worden over je Playground-toegang.
-      about_title: Wat is de Playground?
-      about_text_1: De Playground is een ruimte waar digitale makers, ondernemers en kunstenaars samenkomen om te experimenteren, samen te werken en impact te maken. Het is meer dan een plek; het is een community gebouwd op innovatie, openheid en wederzijdse groei.
-      about_text_2: "In de Playground beelden we de toekomst niet alleen in—we spelen haar tot leven. Hier betekent spelen: meebewegen met mogelijkheden in plaats van begrensd te worden door structuur."
-      projects_title: Huidige Projecten
+    shared:
+      personal: Personal Playground
+      organizational: Organizational Playground
+      collective: Collective Playground
+      head: Hoofd
+      heart: Hart
+      hara: Hara
+      hhh_title: "Hoofd, Hart & Hara"
+      hhh_alt: "Drie overlappende cirkels — Hoofd, Hart en Hara — die elkaar in het midden raken."
       project_nft_museum: NFT Museum
-      project_nft_museum_desc: Samenwerking met kunstenaars en curatoren om digitale kunst tot leven te brengen en de community te betrekken via NFT's.
+      project_nft_museum_desc: Samen met kunstenaars en curatoren digitale kunst tot leven brengen en de community betrekken via NFT's.
       project_cosmolocal: Cosmolocal
-      project_cosmolocal_desc: Het verkennen van de balans tussen lokale productie en wereldwijde netwerken. Nieuwe verbindingen leggen.
-      project_entrepreneurs: Lokale Ondernemers Onboarding
-      project_entrepreneurs_desc: Lokale bedrijven in Amsterdam helpen verbinden met de wereldwijde blockchain-community.
-      explore_btn: Ontdek
-      get_involved_title: Doe mee
-      get_involved_text: De Playground staat open voor makers, ondernemers en iedereen daartussenin. Of je nu een project wilt starten, je bij een community wilt aansluiten of wilt bijdragen aan lopend werk, je bent welkom!
-      join_playground: Sluit je aan bij de Playground
-      stories_title: Verhalen & Podcasts
-      stories_subtitle: Luister naar onze community van makers, kunstenaars en denkers.
-      story_nima: "Kunstenaar in de spotlight: Nima"
-      story_nima_desc: Ontdek Nima's creatieve proces en hoe zij blockchaintechnologie gebruikt om meeslepende kunstervaringen te maken.
-      read_story: Lees verhaal
-      story_daos: De Toekomst van DAO's
-      story_daos_desc: Leer van experts hoe DAO's de toekomst van bestuur en samenwerking vormgeven.
-      listen_podcast: Luister podcast
-      story_cosmolocal: "Cosmolocalisme: Lokaal en Globaal Verbinden"
-      story_cosmolocal_desc: Ontdek hoe cosmolocalisme wederzijdse kennisdeling tussen lokale en mondiale netwerken bevordert.
-      voices_title: Stemmen uit de Community
-      voice_1: "Een gedecentraliseerde ruimte waar kunst, crypto en community op natuurlijke wijze evolueren. Geen routekaart, geen dwang—alleen beweging."
-      voice_1_by: "— Een ondernemer"
-      voice_2: Ik kwam hier zonder plan, en nu bouwen we samen iets buitengewoons.
-      voice_2_by: "— Een deelnemer"
-      voice_3: De Playground ademt vrijheid. Niets is geforceerd, alles stroomt.
-      voice_3_by: "— Een kunstenaar"
+      project_cosmolocal_desc: Op zoek naar de balans tussen lokale productie en mondiale netwerken — en de nieuwe verbindingen daartussen.
+      project_entrepreneurs: Local Entrepreneur Onboarding
+      project_entrepreneurs_desc: Lokale ondernemers in Amsterdam op weg helpen in nieuwe technologie en de netwerken eromheen.
       value_freedom: Vrijheid
       value_freedom_desc: Beweeg tussen plekken die je inspireren.
       value_curiosity: Nieuwsgierigheid
@@ -95,47 +60,284 @@ nl:
       value_meeting_desc: Laat de Ki stromen en resoneren.
       value_meaning: Betekenis
       value_meaning_desc: "Geef iets door — samen."
-      teaser: Wat als je spelenderwijs het verschil kunt maken?
-      statement: In de Playground creëren we samen een unieke ruimte voor experimenteren en ontdekken. Hier delen we onze passie en zetten we ideeën om in actie. Doe mee en laten we samen groeien!
-      get_involved: Doe mee
-      learn_more: meer leren
-    explore:
-      title: Ontdek de Playground
-      subtitle: Ontdek kunst, projecten en verhalen van de Playground-community.
-      art_title: Kunstcollectie
-      art_subtitle: Een permanente collectie van digitale en fysieke kunstwerken, samengesteld binnen de Playground.
-      featured_artwork: Uitgelicht Kunstwerk
-      featured_artwork_desc: Ontdek NFT- en digitale kunstwerken uit onze collectie.
-      curated_artists: Geselecteerde Kunstenaars
-      curated_artists_desc: Ontmoet de kunstenaars die de toekomst van digitale creativiteit vormgeven.
-      ongoing_exhibitions: Lopende Tentoonstellingen
-      ongoing_exhibitions_desc: Bezoek onze nieuwste tentoonstellingen in de Playground.
-      projects_title: Verken Projecten
-      projects_subtitle: Ontdek actieve projecten binnen de Playground.
-      live_experiments: Live Experimenten
-      live_experiments_desc: Volg gedecentraliseerde experimenten en blockchain-prototypes.
-      collaborative_builds: Samenwerkingsprojecten
-      collaborative_builds_desc: Werk samen met makers en ontwikkelaars aan community-projecten.
-      stories_title: Verhalen uit de Community
-      stories_subtitle: Lees over de mensen die de Playground vormgeven.
-      featured_story: Uitgelicht Verhaal
-      featured_story_title: Drie Jaar in het Walenweeshuis
-      featured_story_desc: Van mei 2022 tot augustus 2025 was de NFT Playground thuis in het Walenweeshuis. Een terugblik op wat we samen hebben gebouwd.
-      watch_and_read: Bekijk & lees
-      founder_insights: Oprichtersverhalen
-      founder_insights_desc: Ontmoet de visionairs achter Playground-projecten.
-      podcast_episodes: Podcast Afleveringen
-      podcast_episodes_desc: Luister naar gesprekken met makers en vernieuwers.
-      community_spotlights: Community Spotlights
-      community_spotlights_desc: Ontdek leden die het verschil maken.
-      spaces_title: Ruimtes in de Playground
-      spaces_subtitle: Vind jouw plek binnen de Playground.
-      nft_museum: Het NFT Museum
-      nft_museum_desc: Een speciale ruimte voor digitale en blockchain-gebaseerde kunst.
-      co_creation_labs: Co-Creatie Labs
-      co_creation_labs_desc: Ruimtes voor samenwerking, brainstormen en prototyping.
-      event_hall: Evenementenzaal
-      event_hall_desc: Organiseer en bezoek talks, workshops en bijeenkomsten.
+      archive_label: Uit het archief
+      archive_text: "Deze pagina beschrijft een eerder experiment (2023–2025) uit de jaren in het Walenweeshuis. Ze blijft bewaard ter referentie en beschrijft niet meer hoe Playground vandaag werkt."
+      archive_link: Bekijk de Playground Community van nu
+    home:
+      tagline: A space pregnant with possibility
+      hero_heading_html: "Wat wil er"
+      hero_heading_end: "tot leven komen?"
+      hero_subtitle: "Playground brengt mensen, ideeën en mogelijkheden bij elkaar — en schept de omstandigheden waarin iets nieuws kan groeien."
+      hero_art: The art of making things happen.
+      intent_question: Wat brengt jou naar de Playground?
+      pick_intent: "Je hebt geen plan nodig — kies wat goed voelt"
+      and_then: "en dan…"
+      intent_explore: Ontdekken
+      intent_explore_desc: Ik ben nieuwsgierig. Laat me rondkijken.
+      intent_explore_title: Loop binnen.
+      intent_explore_text: Kijk wat hier tot nu toe gegroeid is, of kom langs bij een bijeenkomst en laat je verrassen.
+      intent_create: Creëren
+      intent_create_desc: Ik heb een idee om mee te spelen.
+      intent_create_title: Breng je idee mee.
+      intent_create_text: "Voor jezelf, je organisatie of een groep — samen ontdekken we wat het nodig heeft om te groeien."
+      intent_connect: Verbinden
+      intent_connect_desc: Ik kom voor mensen en vonken.
+      intent_connect_title: Ontmoet iemand onverwachts.
+      intent_connect_text: Bijeenkomsten zijn de makkelijkste ingang. In de community gaat het verder.
+      intent_contribute: Bijdragen
+      intent_contribute_desc: Ik heb iets te delen.
+      intent_contribute_title: Help de ruimte mogelijk maken.
+      intent_contribute_text: "Members verbinden zich aan de community — en daarmee aan de bodem waarin nieuwe ideeën wortel schieten."
+      go_projects: Projecten & Verhalen
+      go_gatherings: Komende bijeenkomsten
+      go_what_we_do: Wat we doen
+      go_community: De Community
+      go_membership: Word member
+      go_giving_back: Hoe waarde terugvloeit
+      philosophy_label: Onze manier van kijken
+      philosophy_title: Nurture what wants to emerge.
+      philosophy_text_1: "Iets waarmaken betekent niet dat je het forceert. Een zaadje heeft aarde, licht, water en ruimte nodig — je kunt de groei verzorgen, maar niet voorschrijven wat het wordt."
+      philosophy_text_2: "Dat is wat Playground doet: de omstandigheden scheppen waarin wat wil ontstaan zich kan ontwikkelen. Door ontmoeting, nieuwsgierigheid, creativiteit en samenwerking."
+      philosophy_link: Hoe we werken
+      playgrounds_title: Drie playgrounds, één manier van werken
+      playgrounds_subtitle: Geen drie losse bedrijven — dezelfde filosofie, toegepast op drie niveaus.
+      personal_text: Voor mensen die iets willen ontdekken, ontwikkelen of waarmaken.
+      organizational_text: Voor organisaties die nieuwe mogelijkheden willen verkennen — en ze ook echt willen realiseren.
+      collective_text: Voor communities en netwerken die samen iets willen neerzetten.
+      read_more: Lees meer
+      hhh_label: Daaronder
+      hhh_text: "Denken, voelen en handelen zijn geen drie stappen of drie diensten. In alles wat we doen komen ze samen: begrip, verbinding en gegrond handelen."
+      hhh_link: Meer over onze manier van werken
+      grows_title: Wat hier groeit
+      grows_subtitle: Voorbeelden van wat Playground mogelijk heeft gemaakt. Geen definitie — een inkijkje.
+      read_story: Lees het verhaal
+      more_projects: Meer projecten
+      community_label: De Playground Community
+      community_title: Word er deel van.
+      community_text: "Members dragen de community — met hun aanwezigheid, hun ideeën en hun financiële bijdrage. Membership is minder een toegangsbewijs dan een vorm van commitment."
+      community_reciprocity: "Commerciële activiteiten en community kunnen elkaar versterken: een deel van de waarde die ontstaat kan terugvloeien naar de community."
+      community_cta: Word member
+      values_title: Waar we om geven
+      values_link: Meer over onze waarden
+    what_we_do:
+      meta_title: Wat we doen
+      meta_description: "Personal, Organizational en Collective Playground — drie manieren waarop Playground mensen, organisaties en communities helpt dingen waar te maken."
+      label: Wat we doen
+      title: Drie playgrounds
+      subtitle: "Eén filosofie, toegepast waar het nodig is: voor een mens, een organisatie of een community."
+      jump_to: Ga naar
+      think_of: Denk aan
+      personal_for: Voor mensen die iets willen ontdekken, ontwikkelen of waarmaken.
+      personal_text: Soms wil er iets in je in beweging komen — een vraag, een talent, een project, een verandering. De Personal Playground biedt ruimte en begeleiding om dat vorm te geven.
+      personal_examples:
+        - Persoonlijke ontwikkeling en bewustwording
+        - Shiatsu en lichaamsgericht werken
+        - Creativiteit en persoonlijke projecten
+        - Workshops, ontmoetingen en individuele begeleiding
+      personal_core: Het vertrekpunt is nooit een vastgelegde uitkomst, maar aandacht voor wat al probeert te groeien.
+      organizational_for: Voor bedrijven en organisaties die nieuwe mogelijkheden willen ontdekken en realiseren.
+      organizational_text: Nieuwe technologie opent deuren, maar het zijn mensen die erdoor lopen. De Organizational Playground helpt teams verkennen wat er mogelijk is — en het in de praktijk laten werken.
+      organizational_examples:
+        - AI en samenwerking tussen mens en technologie
+        - Innovatie en organisatieontwikkeling
+        - Nieuwe vormen van samenwerken
+        - AI-agents, workflows en experimenten
+        - Innovation sprints en co-creatie
+      organizational_core: "We verkopen geen technologie. We helpen mensen en organisaties om nieuwe mogelijkheden daadwerkelijk te realiseren."
+      collective_for: Voor communities, netwerken en mensen die samen iets willen realiseren.
+      collective_text: "Sommige dingen kunnen alleen samen. De Collective Playground ondersteunt groepen bij het vinden van een gedeelde richting, het nemen van besluiten en het samen creëren van waarde."
+      collective_examples:
+        - Community building
+        - Hackathons en gezamenlijke projecten
+        - Open source en kennisdeling
+        - Collectieve besluitvorming en governance
+        - Nieuwe vormen van waardecreatie en samenwerking
+      collective_core: "De kunst is ruimte maken voor veel stemmen — en toch iets in beweging krijgen."
+      one_way_title: Verschillende niveaus, dezelfde werkwijze
+      one_way_text: "Of het nu om één mens, een team of een heel netwerk gaat: we werken met Hoofd, Hart & Hara, met aandacht voor contact, afstemming en experiment."
+      one_way_link: Hoe we werken
+      work_with_title: Werken met Playground
+      work_with_text: "Playground is een onderneming. Naast de community nemen we betaalde opdrachten aan, zoals:"
+      work_with_items:
+        - Opdrachten voor organisaties
+        - AI- en innovatietrajecten
+        - Workshops en sessies
+        - Persoonlijke begeleiding
+        - Ontwikkeling en realisatie van projecten
+      partners_title: Partners
+      partners_text: "Partners kunnen per project of activiteit aansluiten — met hun eigen kennis, netwerk of vakmanschap. Zo werken we graag: open, en ingericht op wat het project nodig heeft."
+      partners_link: Over Bart & partners
+    how_we_work:
+      meta_title: Hoe we werken
+      meta_description: "The art of making things happen: Hoofd, Hart & Hara, contact en afstemming, co-creatie en ruimte voor wat wil ontstaan."
+      label: Hoe we werken
+      title: The art of making things happen
+      subtitle: Niet door een uitkomst af te dwingen, maar door de omstandigheden te scheppen waarin iets kan groeien.
+      emerge_title: Nurture what wants to emerge
+      emerge_text_1: "Denk aan een zaadje. Het heeft aarde, licht, water en ruimte nodig. Je kunt ervoor zorgen — maar je bepaalt niet wat het wordt. Wat groeit, komt van binnenuit."
+      emerge_text_2: "Ideeën, mensen en organisaties werken net zo. Vaak wil er al iets gebeuren; het mist alleen de juiste omstandigheden. Ons werk is dat op te merken, en het te geven wat het nodig heeft."
+      emerge_text_3: "Niet alles hoeft vooraf vast te liggen. Juist in ontmoeting en samenwerking ontstaan onverwachte mogelijkheden."
+      hhh_intro: "Drie dimensies die altijd samenkomen. Geen drie diensten of afdelingen, maar één integrale manier van werken."
+      head_text: "Denken, begrijpen, verbeelden en bewustzijn. Helder zien wat er is — en wat er zou kunnen zijn."
+      heart_text: "Voelen, verbinden, betrokkenheid en afstemming. Echt contact maken, met elkaar en met wat ertoe doet."
+      hara_text: "Lichaam, gronding, handelen en manifestatie. Vanuit het centrum van het lichaam worden ideeën stappen die je echt kunt zetten."
+      hhh_together: "Hoofd zonder hart blijft abstract. Hart zonder hara blijft een wens. Samen gebeurt het."
+      contact_title: Eerst contact
+      contact_text: "Alles begint met echt contact — met een mens, een vraag, een plek. Aandacht is het begin."
+      attune_title: Afstemming
+      attune_text: Luisteren naar wat nu nodig is, en bijsturen als het beweegt. Een plan is een vertrekpunt, geen kooi.
+      cocreate_title: Co-creatie
+      cocreate_text: "We maken dingen niet voor mensen, maar met ze. Wat ontstaat is van wie het samen hebben laten gebeuren."
+      experiment_title: Experimenteren
+      experiment_text: "Proberen, kijken, leren, opnieuw proberen. Kleine experimenten maken ruimte voor wat niemand had kunnen plannen."
+      essay_label: Verder lezen
+      essay_title: Dozen en stromen
+      essay_text: Een essay over het verschil tussen de veiligheid van de doos en de mogelijkheden van de stroom — en waarom dingen waarmaken om allebei vraagt.
+      essay_link: Lees “Playing the future”
+      cta_title: Waar wil je beginnen?
+      cta_what_we_do: Wat we doen
+      cta_community: De Community
+    community:
+      meta_title: De Community
+      meta_description: "De Playground Community: een plek waar mensen zich actief aan Playground verbinden. Membership als commitment — wat je krijgt, wat je bijdraagt en hoe je meedoet."
+      label: De Playground Community
+      title: Een plek om bij te horen — en samen te dragen
+      subtitle: De community is de vruchtbare bodem van Playground. Waar mensen elkaar ontmoeten, ideeën bovenkomen en nieuwe initiatieven kunnen starten.
+      what_title: Wat is de Playground Community?
+      what_text_1: "De community bestaat uit mensen die zich actief aan Playground verbinden: makers, denkers, ondernemers, kunstenaars en nieuwsgierigen. Mensen die willen ontmoeten, leren, bouwen en delen."
+      what_text_2: "Het is de plek waar ontmoetingen ideeën worden, en ideeën initiatieven — soms voor één persoon, soms voor velen."
+      why_title: Waarom membership?
+      why_text_1: "Membership is niet in de eerste plaats een toegangsbewijs of een kortingssysteem. Het is een vorm van commitment."
+      why_text_2: "Een member draagt financieel bij aan het voortbestaan en de ontwikkeling van de community. Daarmee maak je de omgeving mogelijk waarin nieuwe ideeën en initiatieven kunnen ontstaan — voor jezelf en voor anderen."
+      why_quote: "Membership zegt: ik wil dat deze plek bestaat."
+      receive_title: Wat membership kan bieden
+      receive_items:
+        - Toegang tot de community
+        - Deelname aan bijeenkomsten en activiteiten
+        - Ontmoeting met andere members
+        - Ruimte om eigen ideeën en initiatieven in te brengen
+        - Bijdragen aan gezamenlijke projecten
+        - Een netwerk waarin kennis, contacten en mogelijkheden worden gedeeld
+      give_title: Wat je bijdraagt
+      give_items:
+        - Een financiële bijdrage die de community gaande houdt
+        - Je aanwezigheid, nieuwsgierigheid en aandacht
+        - Je kennis, vaardigheden en netwerk — voor zover je die wilt delen
+        - Zorg voor de ruimte en voor elkaar
+      membership_label: Membership
+      membership_title: Manieren om member te zijn
+      membership_text: "Niet iedereen draagt op dezelfde manier bij, dus er komen verschillende vormen van membership en bijdrage."
+      membership_forming_title: In wording — samen
+      membership_forming_text: "De vormen van membership worden nog vormgegeven, samen met de eerste members. Er liggen nog geen prijzen of voorwaarden vast. Wil je daar deel van zijn? Kom ons ontmoeten."
+      # Voeg hier vormen toe zodra ze zijn vastgesteld, bijv.:
+      # membership_forms:
+      #   - name: …
+      #     text: …
+      membership_forms: []
+      reciprocity_title: Waarde teruggeven aan de community
+      reciprocity_intro: "Playground heeft twee kanten die elkaar nodig hebben: een commerciële onderneming en een community."
+      commercial_title: Commerciële Playground
+      commercial_text: "Opdrachten, AI- en innovatietrajecten, workshops, begeleiding en projecten. Een onderneming van de initiatiefnemer, met partners die per project aansluiten."
+      community_title: Playground Community
+      community_text: "De vruchtbare bodem: ontmoeting, ideeën, contacten en samenwerkingen — waaruit nieuw werk en nieuwe initiatieven groeien."
+      reciprocity_note: "Een deel van de waarde die door commerciële activiteiten ontstaat, kan terugvloeien naar de community — bijvoorbeeld via een vrijwillige bijdrage, een donatie of een community fund. Hoe precies, willen we samen vormgeven; er ligt nog niets vast."
+      join_title: Hoe je kunt deelnemen
+      join_steps:
+        - title: Kom ons ontmoeten
+          text: "Kom naar een bijeenkomst. Geen voorwaarden, geen verplichtingen — kijk wat er gebeurt."
+        - title: Leer de community kennen
+          text: "Ontmoet members, doe mee aan een activiteit, breng een vraag of idee in."
+        - title: Verbind je
+          text: "Als het goed voelt, word je member en help je de community dragen."
+      join_gatherings: Komende bijeenkomsten
+      history_label: Waar we vandaan komen
+      history_title: Eerdere experimenten
+      history_text: "Tussen 2022 en 2025 experimenteerde de community in het Walenweeshuis met een NFT-KeyPass, een DAO en een eigen token. Die experimenten hebben gevormd wat de community nu is. De pagina's blijven bewaard als archief."
+      history_keypass: De KeyPass
+      history_governance: De DAO
+      history_token: De PLG-token
+      history_networks: Netwerken die elkaar hier vonden
+    projects:
+      meta_title: Projecten & Verhalen
+      meta_description: "Wat er binnen Playground ontstaat: projecten en verhalen over kunst, technologie, community en experiment."
+      label: Projecten & Verhalen
+      title: Wat hier ontstaat
+      subtitle: Projecten, verhalen en experimenten — voorbeelden van wat mogelijk wordt als mensen elkaar ontmoeten en samen iets in beweging zetten.
+      featured_label: Uitgelicht verhaal
+      featured_text: "Van mei 2022 tot augustus 2025 was het Walenweeshuis het thuis van de Playground. Een terugblik op wat we samen bouwden."
+      watch_and_read: Kijk & lees
+      projects_title: Projecten
+      projects_subtitle: "Kunst, technologie, community en experiment — een paar dingen die in de Playground gegroeid zijn."
+      themes: Thema's
+      tag_art: Kunst
+      tag_technology: Technologie
+      tag_community: Community
+      tag_experiment: Experiment
+      go_story: Lees het verhaal
+      stories_title: Verhalen & meer
+      essay_title: Playing the future
+      essay_text: Een essay over dozen en stromen — en de moed om te volgen wat ontstaat.
+      vision_title: Onze visie
+      vision_text: Een open ruimte om de toekomst al spelend vorm te geven.
+      networks_title: Netwerken die elkaar hier vonden
+      networks_text: Groepen en communities die elkaar in de Playground hebben gevonden.
+      gatherings_title: Bijeenkomsten
+      gatherings_text: Komende en eerdere evenementen, van meetups tot exposities.
+      read_more: Lees meer
+      idea_title: Wil er iets tot leven komen?
+      idea_text: "Elk project hier begon als een idee, een vraag of een ontmoeting. Het jouwe kan de volgende zijn."
+      idea_community: Sluit je aan bij de community
+    about:
+      meta_title: Over ons
+      meta_description: "De visie en achtergrond van Playground Amsterdam, de initiatiefnemer en partners, en de waarden en principes van waaruit we werken."
+      label: Over Playground
+      title: A space pregnant with possibility
+      subtitle: Playground is niet alleen een plek waar mensen samenkomen. Het is een omgeving waarin mensen, ideeën en mogelijkheden tot leven kunnen komen.
+      vision_title: Visie
+      vision_text_1: "We leven in een wereld in transitie. Oude systemen verliezen hun vanzelfsprekendheid, terwijl nieuwe mogelijkheden ontstaan — nog niet als helder alternatief, maar als ruimte om te ontdekken, te creëren en dingen anders te doen."
+      vision_text_2: "Wij geloven dat het nieuwe niet ontstaat door alles vooraf te plannen en te beheersen. Het groeit wanneer mensen de ruimte krijgen om hun intenties te volgen, elkaar te inspireren en samen mogelijkheden te verkennen."
+      vision_link: Lees de volledige visie
+      background_title: Achtergrond
+      background_text_1: "Playground begon als de NFT Playground in het Walenweeshuis in Amsterdam (2022–2025): een levend lab voor digitale kunst, technologie en community. Exposities, bijeenkomsten, workshops en experimenten met nieuwe vormen van eigendom en governance."
+      background_text_2: "Wat na dat hoofdstuk bleef, is geen gebouw maar een manier van kijken en werken: mensen, ideeën en mogelijkheden bij elkaar brengen, en ruimte geven aan wat wil ontstaan. Vandaag geldt dat voor mensen, organisaties en communities."
+      background_link: Drie jaar in het Walenweeshuis
+      initiator_label: De initiatiefnemer
+      initiator_name: Bart Bloemers
+      initiator_lead: "Bart Bloemers (1970) is initiatiefnemer, ondernemer en verbinder. Zijn werk beweegt zich op het snijvlak van technologie, kunst, persoonlijke ontwikkeling en nieuwe vormen van samenwerking."
+      initiator_paragraphs:
+        - "Door de jaren heen heeft hij verschillende werelden verkend en met elkaar verbonden. Van internetondernemerschap en digitale innovatie tot shiatsu en lichaamsbewustzijn. Hij stond aan de basis van onder meer Shiatsu Centrum Amsterdam en HOF20, en initieerde projecten waarin kunst, technologie en ontmoeting samenkomen."
+        - "Wat hem drijft, is de ruimte tussen mensen en ideeën. De overtuiging dat er vaak al veel potentieel aanwezig is, maar dat het de juiste aandacht, verbinding en ruimte nodig heeft om tot bloei te komen."
+        - "Hij houdt ervan om te pionieren, nieuwe mogelijkheden te onderzoeken en mensen met verschillende achtergronden samen te brengen. Niet door alles vooraf uit te tekenen, maar door een omgeving te creëren waarin mensen kunnen ontdekken, bijdragen en samen iets kunnen realiseren."
+        - "De wereld verandert voortdurend. Bart ziet die veranderingen niet alleen als uitdagingen, maar vooral als uitnodigingen om anders te denken, samen te werken en nieuwe perspectieven te ontwikkelen."
+      initiator_belief: "De toekomst maken we niet vóór elkaar, maar mét elkaar."
+      initiator_enterprise: "Playground is de onderneming van Bart. Vanuit hier wordt het commerciële werk — voor mensen en organisaties — uitgevoerd, met partners die per project aansluiten."
+      inspires_title: Wat mij inspireert
+      inspires_paragraphs:
+        - "Je leert me misschien kennen als iemand die graag nieuwe wegen verkent. Wandelend tussen de pelgrims in Santiago de Compostela, verdwalend in de monumentale werken van Richard Serra, liggend op een futon onder de handen van een shiatsutherapeut, of geraakt door de muziek en menselijkheid van <em>As It Is in Heaven</em>."
+        - "Ik ben nieuwsgierig naar wat mensen beweegt, wat ons verbindt en wat er kan ontstaan wanneer we elkaar werkelijk ontmoeten."
+      partners_title: Partners
+      partners_text: "Partners kunnen per project of activiteit aansluiten. Zo krijgt elk project de mensen en kennis die het nodig heeft, zonder dat alles in één organisatie hoeft te liggen. Zin om samen te werken?"
+      values_title: Waarden
+      values_intro: Vijf waarden die de Playground vanaf het begin meedraagt.
+      value_freedom_text: "Ruimte om te bewegen, je eigen intentie te volgen en van richting te veranderen. Niets wordt afgedwongen; je doet mee omdat je dat wilt."
+      value_curiosity_text: "Verwondering vóór oordeel. Vragen stellen, dingen uitproberen, verrast worden door wat je nog niet wist."
+      value_welcome_text: "Iedereen mag binnenkomen, ook zonder te weten wat je zoekt. En iedereen helpt anderen zich thuis te voelen."
+      value_meeting_text: "Echte ontmoeting is waar het begint — tussen mensen, ideeën en disciplines. Daar gaat de energie, de Ki, stromen."
+      value_meaning_text: "Wat we maken moet ertoe doen: voor iemand, voor een community, voor de wereld. En het moet worden doorgegeven."
+      principles_title: Principes
+      principles:
+        - Ruimte geven aan wat wil ontstaan, in plaats van een uitkomst op te leggen.
+        - "Eerst contact: aandacht voor mensen vóór plannen."
+        - "Hoofd, Hart & Hara samen — nooit het een zonder de ander."
+        - Experimenteren, leren en onderweg bijsturen.
+        - "Wederkerigheid: wat hier groeit, kan terugvloeien naar waar het vandaan kwam."
+        - "Openheid: in hoe we werken, delen en samenwerken."
+      who_link: "Wie we zijn: hart, hoofd en handen"
+    playing_the_future:
+      label: Een essay
+      meta_description: "Playing the future: een essay over dozen en stromen, en de moed om te volgen wat ontstaat."
+      english_only: Dit essay is (nog) alleen in het Engels beschikbaar.
+      back: Terug naar Hoe we werken
     stories:
       featured_label: Uitgelicht Verhaal
       title: Drie Jaar in het Walenweeshuis
@@ -164,37 +366,6 @@ nl:
       cta_title: Het verhaal gaat door.
       cta_text: "De Playground zoekt een nieuw thuis. De community is er nog steeds — nog steeds aan het creëren, verbinden en de toekomst spelen."
       cta_button: Doe mee
-    get_involved:
-      title: Stap in de Flow
-      subtitle: "De Playground staat open—waar wil je beginnen? Of je hier bent om te creëren, te verbinden of bij te dragen, er is een plek voor jou."
-      global_local_title: "Lokale Impact, Mondiale Kennis"
-      global_local_text: Door kennis en middelen te delen tussen lokale gemeenschappen en mondiale netwerken, versterken we zelfproductie en bestuur. Wat lokaal wordt gecreëerd stroomt naar een mondiale kennishub, zodat iedereen kan profiteren.
-      create_title: Creëer & Experimenteer
-      create_text: "Start je eigen NFT, DAO, of experimenteer met nieuwe ideeën. De ruimte is van jou om te verkennen."
-      start_a_project: Start een Project
-      discover_title: Ontdek & Verbind
-      discover_text: "Dwaal door de Playground, bekijk live projecten en ervaar digitale kunst."
-      explore: Verken
-      cocreate_title: Co-Creëer & Draag bij
-      cocreate_text: Ontmoet makers, deel kennis en help de Playground samen vorm te geven.
-      join_a_community: Sluit je aan bij een Community
-    now:
-      title: Live in de Playground
-      subtitle: Ontdek de projecten die op dit moment plaatsvinden in de Playground. Doe mee, leer en bouw mee aan de toekomst.
-      active_projects: Actieve Projecten
-      active_subtitle: Bekijk waar we op dit moment aan werken en sluit je aan.
-      nft_museum: NFT Museum
-      nft_museum_desc: Samen met Nima en kunstenaars bouwen we aan een NFT-expositie.
-      more_info: Meer info
-      cosmolocal: Cosmolocal (Mei)
-      cosmolocal_desc: Een maand gewijd aan het verbinden van lokale en globale kennis.
-      join_in: Doe mee
-      entrepreneurs: Onboarding van ondernemers
-      entrepreneurs_desc: We introduceren lokale ondernemers in de buurt aan Web3 en de Playground.
-      connect: Sluit je aan
-      idea_title: Heb jij een idee?
-      idea_text: De Playground groeit door initiatieven van de community. Wil jij iets organiseren of bijdragen? Laat het ons weten!
-      start_project: Start een project
     events:
       title: Events in de Playground
       subtitle: Van meetups tot exposities—ontdek wat er speelt in de Playground en doe mee!
@@ -280,4 +451,3 @@ nl:
       nft_access_text: Alleen keypassholders kunnen PLG minten en beheren.
       community_use_title: Community gebruik
       community_use_text: "PLG wordt gebruikt als loyaliteitstoken voor bezoekers, zodat ze makkelijk kunst en consumpties kunnen kopen."
-    who_we_are:

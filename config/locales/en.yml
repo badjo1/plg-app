@@ -2,89 +2,54 @@ en:
   locales:
     nl: Nederlands
   global:
+    skip_to_content: Skip to content
+    meta:
+      tagline: The art of making things happen
+      description: "Playground Amsterdam helps people, organisations and communities make things happen — by bringing people, ideas and possibilities together, and nurturing what wants to emerge."
+    contact:
+      email: Get in touch
+      gathering: Meet us at a gathering
     footer:
-      about_us: About us
+      community: Community
+      gatherings: Gatherings
+      networks: Networks
+      read_more: Read more
       who_we_are: Who we are
-      what_we_do: What we do
       vision: Vision
+      stories: Three years in the Walenweeshuis
       privacy: Privacy
-      here_and_now: Here & Now
-      get_involved: Get Involved
-      explore: Explore
-      communities: Communities
-      key_holders: Key Holders
-      governance: Governance
-      token: Token
       tagline: make room for what's next
+      subline: The art of making things happen.
     forms:
       submit: SAVE
     menu:
+      label: Main navigation
+      toggle: Toggle menu
       home: Home
-      stories: Stories
-      Events: Events
-      podcast: Podcast
-      calendar: Check the agenda
-      contact: Contact
-      learn_more: Learn more
+      what_we_do: What we do
+      how_we_work: How we work
+      community: The Community
+      projects: Projects & Stories
+      about: About
+      become_member: Become a member
       login: Sign in
       logout: Sign out
   pages:
-    home:
-      tagline: A space pregnant with possibility
-      hero_heading_html: "What brings you<br>to the"
-      hero_subtitle: Follow your curiosity. Bring an idea. Meet someone unexpected.
-      hero_cta: "You don't need a plan — just an intention."
-      pick_intent: Pick what feels right
-      intent_explore: Explore
-      intent_explore_desc: "I'm curious. Show me around."
-      intent_create: Create
-      intent_create_desc: "I've got an idea to play with."
-      intent_connect: Connect
-      intent_connect_desc: "I'm here for people and sparks."
-      intent_contribute: Contribute
-      intent_contribute_desc: "I've got something to share."
-      custom_label: Or tell us in your own words
-      custom_placeholder: "Or tell us in your own words…"
-      and_then: "and then…"
-      make_connection: Make a connection
-      email_title: Your email is your key.
-      email_subtitle: No password. No fuss. Just a way back in.
-      lets_explore: "Let's explore"
-      lets_create: "Let's create"
-      lets_connect: "Let's connect"
-      lets_contribute: "Let's contribute"
-      agree_text: By continuing, you agree to be contacted about your Playground access.
-      about_title: What is the Playground?
-      about_text_1: The Playground is a space where digital creators, entrepreneurs, and artists come together to experiment, collaborate, and create impact. It's more than just a place; it's a community built on innovation, openness, and mutual growth.
-      about_text_2: "At the Playground, we don't just imagine the future—we play it into existence. Here, play means flowing with possibility rather than being confined by structure."
-      projects_title: Current Projects
+    shared:
+      personal: Personal Playground
+      organizational: Organizational Playground
+      collective: Collective Playground
+      head: Head
+      heart: Heart
+      hara: Hara
+      hhh_title: "Head, Heart & Hara"
+      hhh_alt: "Three overlapping circles — Head, Heart and Hara — that meet in the middle."
       project_nft_museum: NFT Museum
-      project_nft_museum_desc: Collaborating with artists and curators to bring digital art to life and engage the community through NFTs.
+      project_nft_museum_desc: Working with artists and curators to bring digital art to life and engage the community through NFTs.
       project_cosmolocal: Cosmolocal
-      project_cosmolocal_desc: Exploring the balance between local production and global networks. Creating new connections.
+      project_cosmolocal_desc: Exploring the balance between local production and global networks — and the new connections in between.
       project_entrepreneurs: Local Entrepreneur Onboarding
-      project_entrepreneurs_desc: Supporting local businesses in Amsterdam to connect with the global blockchain community.
-      explore_btn: Explore
-      get_involved_title: Get Involved
-      get_involved_text: The Playground is open to creators, entrepreneurs, and everyone in between. Whether you want to start a project, join a community, or contribute to ongoing work, we welcome you!
-      join_playground: Join the Playground
-      stories_title: Stories & Podcasts
-      stories_subtitle: Hear from our community of creators, artists, and thought leaders.
-      story_nima: "Artist Spotlight: Nima"
-      story_nima_desc: "Discover Nima's creative process and how she uses blockchain technology to create immersive art experiences."
-      read_story: Read Story
-      story_daos: The Future of DAOs
-      story_daos_desc: Learn from experts about how DAOs are shaping the future of governance and collaboration.
-      listen_podcast: Listen Podcast
-      story_cosmolocal: "Cosmolocalism: Bridging Local and Global"
-      story_cosmolocal_desc: Explore how cosmolocalism fosters mutual knowledge sharing between local and global networks.
-      voices_title: Community Voices
-      voice_1: "A decentralized space where art, crypto, and community evolve naturally. No roadmap, no force—just movement."
-      voice_1_by: "— An Entrepreneur"
-      voice_2: "I arrived here with no plan, and now we're building something extraordinary together."
-      voice_2_by: "— A participant"
-      voice_3: The Playground breathes freedom. Nothing is forced, everything flows.
-      voice_3_by: "— An artist"
+      project_entrepreneurs_desc: Helping local businesses in Amsterdam find their way into new technology and the networks around it.
       value_freedom: Freedom
       value_freedom_desc: Move between places that inspire you.
       value_curiosity: Curiosity
@@ -95,47 +60,284 @@ en:
       value_meeting_desc: Let the Ki flow and resonate.
       value_meaning: Meaning
       value_meaning_desc: "Pass something on — together."
-      teaser: What if you could make a difference doing what brings you the most joy?
-      statement: "In the Playground, we create a unique space for experimentation and discovery together. Here, we share our passion and turn ideas into action. Join us, and let's grow together!"
-      get_involved: Get Involved
-      learn_more: Learn More
-    explore:
-      title: Explore the Playground
-      subtitle: Discover art, projects, and stories from the Playground community.
-      art_title: Art Collection
-      art_subtitle: A permanent collection of digital and physical artworks curated within the Playground.
-      featured_artwork: Featured Artwork
-      featured_artwork_desc: Explore NFT and digital art pieces from our collection.
-      curated_artists: Curated Artists
-      curated_artists_desc: Meet the artists shaping the future of digital creativity.
-      ongoing_exhibitions: Ongoing Exhibitions
-      ongoing_exhibitions_desc: Visit our latest curated exhibitions in the Playground.
-      projects_title: Explore Projects
-      projects_subtitle: Discover active projects happening inside the Playground.
-      live_experiments: Live Experiments
-      live_experiments_desc: Follow decentralized experiments and blockchain prototypes.
-      collaborative_builds: Collaborative Builds
-      collaborative_builds_desc: Join forces with makers and developers on community-driven projects.
-      stories_title: Community Stories
-      stories_subtitle: Read about the people shaping the Playground.
-      featured_story: Featured Story
-      featured_story_title: Three Years in the Walenweeshuis
-      featured_story_desc: From May 2022 to August 2025, the NFT Playground called the Walenweeshuis home. A recap of what we built together.
+      archive_label: From the archive
+      archive_text: "This page documents an earlier experiment (2023–2025) from the Walenweeshuis years. It is kept for reference and no longer describes how Playground works today."
+      archive_link: See the Playground Community today
+    home:
+      tagline: A space pregnant with possibility
+      hero_heading_html: "What wants to come"
+      hero_heading_end: "to life?"
+      hero_subtitle: "Playground brings people, ideas and possibilities together — and creates the conditions in which something new can grow."
+      hero_art: The art of making things happen.
+      intent_question: What brings you to the Playground?
+      pick_intent: "You don't need a plan — just pick what feels right"
+      and_then: "and then…"
+      intent_explore: Explore
+      intent_explore_desc: "I'm curious. Show me around."
+      intent_explore_title: Wander in.
+      intent_explore_text: See what has grown here so far, or drop by a gathering and let something find you.
+      intent_create: Create
+      intent_create_desc: "I've got an idea to play with."
+      intent_create_title: Bring your idea.
+      intent_create_text: "For yourself, your organisation or a group — let's find out what it needs to grow."
+      intent_connect: Connect
+      intent_connect_desc: "I'm here for people and sparks."
+      intent_connect_title: Meet someone unexpected.
+      intent_connect_text: Gatherings are the easiest way in. The community is where it continues.
+      intent_contribute: Contribute
+      intent_contribute_desc: "I've got something to share."
+      intent_contribute_title: Help make the space possible.
+      intent_contribute_text: "Members commit to the community — and with it, to the soil in which new ideas take root."
+      go_projects: Projects & Stories
+      go_gatherings: Upcoming gatherings
+      go_what_we_do: What we do
+      go_community: The Community
+      go_membership: Become a member
+      go_giving_back: How value flows back
+      philosophy_label: Our way of looking
+      philosophy_title: Nurture what wants to emerge.
+      philosophy_text_1: "Making things happen doesn't mean forcing them. A seed needs soil, light, water and room — you can tend to its growth, but you can't prescribe what it becomes."
+      philosophy_text_2: "That's what Playground does: create the conditions in which what wants to emerge can develop. Through meeting, curiosity, creativity and working together."
+      philosophy_link: How we work
+      playgrounds_title: Three playgrounds, one way of working
+      playgrounds_subtitle: Not three separate businesses — the same philosophy, applied at three levels.
+      personal_text: For people who want to discover, develop or bring something to life.
+      organizational_text: For organisations that want to explore new possibilities — and actually realise them.
+      collective_text: For communities and networks that want to create something together.
+      read_more: Read more
+      hhh_label: Underneath it all
+      hhh_text: "Thinking, feeling and acting are not three steps or three services. In everything we do, the three come together: understanding, connection and grounded action."
+      hhh_link: More about our way of working
+      grows_title: What grows here
+      grows_subtitle: Examples of what Playground has made possible. Not a definition — a glimpse.
+      read_story: Read the story
+      more_projects: More projects
+      community_label: The Playground Community
+      community_title: Become part of it.
+      community_text: "Members carry the community — with their presence, their ideas and their financial support. Membership is less a ticket than a commitment."
+      community_reciprocity: "Commercial work and community can strengthen each other: part of the value created can flow back into the community."
+      community_cta: Become a member
+      values_title: What we hold dear
+      values_link: More about our values
+    what_we_do:
+      meta_title: What we do
+      meta_description: "Personal, Organizational and Collective Playground — three ways Playground helps people, organisations and communities make things happen."
+      label: What we do
+      title: Three playgrounds
+      subtitle: "One philosophy, applied where it's needed: for a person, an organisation or a community."
+      jump_to: Jump to
+      think_of: Think of
+      personal_for: For people who want to discover, develop or bring something to life.
+      personal_text: Sometimes something wants to move in you — a question, a talent, a project, a change. The Personal Playground offers room and guidance to give it shape.
+      personal_examples:
+        - Personal development and awareness
+        - Shiatsu and body-oriented work
+        - Creativity and personal projects
+        - Workshops, meetings and one-to-one guidance
+      personal_core: The starting point is never a fixed outcome, but attention for what is already trying to grow.
+      organizational_for: For companies and organisations that want to discover and realise new possibilities.
+      organizational_text: New technology opens doors, but people walk through them. The Organizational Playground helps teams explore what is possible — and get it working in practice.
+      organizational_examples:
+        - AI and collaboration between people and technology
+        - Innovation and organisational development
+        - New ways of working together
+        - AI agents, workflows and experiments
+        - Innovation sprints and co-creation
+      organizational_core: "We don't sell technology. We help people and organisations actually realise new possibilities."
+      collective_for: For communities, networks and people who want to create something together.
+      collective_text: "Some things can only happen together. The Collective Playground supports groups in finding a shared direction, making decisions and creating value together."
+      collective_examples:
+        - Community building
+        - Hackathons and shared projects
+        - Open source and knowledge sharing
+        - Collective decision-making and governance
+        - New forms of value creation and collaboration
+      collective_core: "The art is to make room for many voices — and still get something moving."
+      one_way_title: Different levels, the same way of working
+      one_way_text: "Whether it's one person, a team or a whole network: we work with Head, Heart & Hara, with attention for contact, attunement and experiment."
+      one_way_link: How we work
+      work_with_title: Working with Playground
+      work_with_text: "Playground is an enterprise. Alongside the community, we take on paid work, such as:"
+      work_with_items:
+        - Assignments for organisations
+        - AI and innovation trajectories
+        - Workshops and sessions
+        - Personal guidance
+        - Developing and realising projects
+      partners_title: Partners
+      partners_text: "Partners can join per project or activity — bringing their own knowledge, network or craft. We like to work that way: open, and shaped around what the project needs."
+      partners_link: About Bart & partners
+    how_we_work:
+      meta_title: How we work
+      meta_description: "The art of making things happen: Head, Heart & Hara, contact and attunement, co-creation and room for what wants to emerge."
+      label: How we work
+      title: The art of making things happen
+      subtitle: Not by forcing an outcome, but by creating the conditions in which something can grow.
+      emerge_title: Nurture what wants to emerge
+      emerge_text_1: "Think of a seed. It needs soil, light, water and room. You can tend to it — but you can't decide what it becomes. What grows comes from within."
+      emerge_text_2: "Ideas, people and organisations work the same way. Something often already wants to happen; it just lacks the right conditions. Our work is to notice it, and to give it what it needs."
+      emerge_text_3: "Not everything has to be fixed in advance. It is precisely in meeting and working together that unexpected possibilities appear."
+      hhh_intro: "Three dimensions that always come together. Not three services or departments, but one integral way of working."
+      head_text: "Thinking, understanding, imagining and awareness. Seeing clearly what is there — and what could be."
+      heart_text: "Feeling, connecting, involvement and attunement. Making real contact, with each other and with what matters."
+      hara_text: "Body, grounding, acting and manifesting. From the centre of the body, ideas become steps you can actually take."
+      hhh_together: "Head without heart stays abstract. Heart without hara stays a wish. Together, things happen."
+      contact_title: Contact first
+      contact_text: "Everything starts with real contact — with a person, a question, a place. Attention is where it begins."
+      attune_title: Attunement
+      attune_text: Listening for what is needed now, and adjusting as things move. A plan is a starting point, not a cage.
+      cocreate_title: Co-creation
+      cocreate_text: "We don't make things for people, but with them. What emerges belongs to those who made it happen together."
+      experiment_title: Experiment
+      experiment_text: "Try, look, learn, try again. Small experiments make room for what nobody could have planned."
+      essay_label: Further reading
+      essay_title: Boxes and streams
+      essay_text: An essay on the difference between the safety of the box and the possibilities of the stream — and why making things happen asks for both.
+      essay_link: Read “Playing the future”
+      cta_title: Where would you like to start?
+      cta_what_we_do: What we do
+      cta_community: The Community
+    community:
+      meta_title: The Community
+      meta_description: "The Playground Community: a place where people actively connect to Playground. Membership as commitment — what you receive, what you contribute and how to take part."
+      label: The Playground Community
+      title: A place to belong to — and to carry together
+      subtitle: The community is the fertile ground of Playground. Where people meet, ideas surface and new initiatives can start.
+      what_title: What is the Playground Community?
+      what_text_1: "The community is made up of people who actively connect themselves to Playground: makers, thinkers, entrepreneurs, artists and curious minds. People who want to meet, learn, build and share."
+      what_text_2: "It's where encounters become ideas, and ideas become initiatives — sometimes for one person, sometimes for many."
+      why_title: Why membership?
+      why_text_1: "Membership is not mainly an entry ticket or a discount scheme. It's a form of commitment."
+      why_text_2: "A member contributes financially to the existence and development of the community. That makes the environment possible in which new ideas and initiatives can emerge — for yourself and for others."
+      why_quote: "Membership says: I want this place to exist."
+      receive_title: What membership can offer
+      receive_items:
+        - Access to the community
+        - Taking part in gatherings and activities
+        - Meeting other members
+        - Room to bring in your own ideas and initiatives
+        - Contributing to shared projects
+        - A network where knowledge, contacts and possibilities are shared
+      give_title: What you contribute
+      give_items:
+        - A financial contribution that keeps the community going
+        - Your presence, curiosity and attention
+        - Your knowledge, skills and network — as far as you want to share them
+        - Care for the space and for each other
+      membership_label: Membership
+      membership_title: Ways to be a member
+      membership_text: "Not everyone contributes in the same way, so there will be different forms of membership and contribution."
+      membership_forming_title: Being shaped — together
+      membership_forming_text: "The forms of membership are still being shaped, together with the first members. No fixed prices or terms yet. Want to be part of that? Come and meet us."
+      # Add forms here once they are agreed, e.g.:
+      # membership_forms:
+      #   - name: …
+      #     text: …
+      membership_forms: []
+      reciprocity_title: Giving back to the community
+      reciprocity_intro: "Playground has two sides that need each other: a commercial enterprise and a community."
+      commercial_title: Commercial Playground
+      commercial_text: "Assignments, AI and innovation trajectories, workshops, guidance and projects. An enterprise of the initiator, with partners joining per project."
+      community_title: Playground Community
+      community_text: "The fertile ground: meeting, ideas, contacts and collaborations — from which new work and new initiatives grow."
+      reciprocity_note: "Part of the value created through commercial work can flow back into the community — for example through a voluntary contribution, a donation or a community fund. How exactly is something we want to shape together; nothing has been fixed yet."
+      join_title: How to take part
+      join_steps:
+        - title: Come and meet us
+          text: "Join a gathering. No conditions, no obligations — just see what happens."
+        - title: Get to know the community
+          text: "Meet members, join an activity, bring a question or an idea."
+        - title: Commit
+          text: "When it feels right, become a member and help carry the community."
+      join_gatherings: Upcoming gatherings
+      history_label: Where we come from
+      history_title: Earlier experiments
+      history_text: "Between 2022 and 2025, in the Walenweeshuis, the community experimented with an NFT KeyPass, a DAO and its own token. Those experiments shaped what the community is today. The pages are kept as an archive."
+      history_keypass: The KeyPass
+      history_governance: The DAO
+      history_token: The PLG token
+      history_networks: Networks that met here
+    projects:
+      meta_title: Projects & Stories
+      meta_description: "What emerges within Playground: projects and stories about art, technology, community and experiment."
+      label: Projects & Stories
+      title: What emerges here
+      subtitle: Projects, stories and experiments — examples of what becomes possible when people meet and set something in motion.
+      featured_label: Featured story
+      featured_text: "From May 2022 to August 2025, the Playground called the Walenweeshuis home. A recap of what we built together."
       watch_and_read: Watch & read
-      founder_insights: Founder Insights
-      founder_insights_desc: Meet the visionaries behind Playground projects.
-      podcast_episodes: Podcast Episodes
-      podcast_episodes_desc: Listen to conversations with creators and innovators.
-      community_spotlights: Community Spotlights
-      community_spotlights_desc: Discover members making an impact.
-      spaces_title: Spaces in the Playground
-      spaces_subtitle: Find your place within the Playground.
-      nft_museum: The NFT Museum
-      nft_museum_desc: A dedicated space for digital and blockchain-based art.
-      co_creation_labs: Co-Creation Labs
-      co_creation_labs_desc: Spaces for collaboration, brainstorming, and prototyping.
-      event_hall: Event Hall
-      event_hall_desc: Host and attend live talks, workshops, and gatherings.
+      projects_title: Projects
+      projects_subtitle: "Art, technology, community and experiment — a few things that have grown in the Playground."
+      themes: Themes
+      tag_art: Art
+      tag_technology: Technology
+      tag_community: Community
+      tag_experiment: Experiment
+      go_story: Read the story
+      stories_title: Stories & more
+      essay_title: Playing the future
+      essay_text: An essay about boxes and streams — and the courage to follow what is emerging.
+      vision_title: Our vision
+      vision_text: An open space to shape the future through play.
+      networks_title: Networks that met here
+      networks_text: Groups and communities that found each other in the Playground.
+      gatherings_title: Gatherings
+      gatherings_text: Upcoming and past events, from meetups to exhibitions.
+      read_more: Read more
+      idea_title: Something that wants to come to life?
+      idea_text: "Every project here started as an idea, a question or a meeting. Yours could be next."
+      idea_community: Join the community
+    about:
+      meta_title: About
+      meta_description: "The vision and background of Playground Amsterdam, the initiator and partners, and the values and principles we work from."
+      label: About Playground
+      title: A space pregnant with possibility
+      subtitle: Playground is not just a place where people come together. It's an environment in which people, ideas and possibilities can come to life.
+      vision_title: Vision
+      vision_text_1: "We live in a world in transition. Old systems are losing their self-evidence, while new possibilities emerge — not yet as a clear alternative, but as room to discover, create and do things differently."
+      vision_text_2: "We believe the new doesn't come from planning and controlling everything in advance. It grows when people get room to follow their intentions, inspire each other and explore possibilities together."
+      vision_link: Read the full vision
+      background_title: Background
+      background_text_1: "Playground started as the NFT Playground in the Walenweeshuis in Amsterdam (2022–2025): a living lab for digital art, technology and community. Exhibitions, gatherings, workshops and experiments with new forms of ownership and governance."
+      background_text_2: "What remained after that chapter is not a building, but a way of looking and working: bringing people, ideas and possibilities together, and nurturing what wants to emerge. Today that applies to people, organisations and communities alike."
+      background_link: Three years in the Walenweeshuis
+      initiator_label: The initiator
+      initiator_name: Bart Bloemers
+      initiator_lead: "Bart Bloemers (1970) is an initiator, entrepreneur and connector. His work moves where technology, art, personal development and new forms of collaboration meet."
+      initiator_paragraphs:
+        - "Over the years he has explored different worlds and connected them — from internet entrepreneurship and digital innovation to shiatsu and body awareness. He was at the root of Shiatsu Centrum Amsterdam and HOF20, among others, and initiated projects in which art, technology and encounter come together."
+        - "What drives him is the space between people and ideas. The conviction that there is often a lot of potential already present, but that it needs the right attention, connection and room to flourish."
+        - "He loves to pioneer, to explore new possibilities and to bring together people from different backgrounds. Not by drawing everything up in advance, but by creating an environment in which people can discover, contribute and make something happen together."
+        - "The world is changing all the time. Bart sees those changes not only as challenges, but above all as invitations to think differently, to work together and to develop new perspectives."
+      initiator_belief: "We don't make the future for each other, but with each other."
+      initiator_enterprise: "Playground is Bart's enterprise. The commercial work — for people and organisations — is carried out from here, with partners joining per project."
+      inspires_title: What inspires me
+      inspires_paragraphs:
+        - "You might get to know me as someone who likes to explore new paths. Walking among the pilgrims in Santiago de Compostela, getting lost in the monumental works of Richard Serra, lying on a futon under the hands of a shiatsu therapist, or moved by the music and humanity of <em>As It Is in Heaven</em>."
+        - "I'm curious about what moves people, what connects us, and what can emerge when we truly meet."
+      partners_title: Partners
+      partners_text: "Partners can join per project or activity. That way every project gets the people and knowledge it needs, without everything having to be fixed in one organisation. Would you like to work together?"
+      values_title: Values
+      values_intro: Five values that have been with the Playground from the start.
+      value_freedom_text: "Room to move, to follow your own intention and to change direction. Nothing is forced; you take part because you want to."
+      value_curiosity_text: "Wonder before judgement. Asking questions, trying things out, being surprised by what you didn't know yet."
+      value_welcome_text: "Everyone may enter, without having to know what they are looking for. And everyone helps make others feel at home."
+      value_meeting_text: "Real encounters are where it starts — between people, ideas and disciplines. That's where the energy, the Ki, starts to flow."
+      value_meaning_text: "What we make should matter: to someone, to a community, to the world. And it should be passed on."
+      principles_title: Principles
+      principles:
+        - Nurture what wants to emerge, rather than imposing an outcome.
+        - "Contact first: attention for people before plans."
+        - "Head, Heart & Hara together — never one without the others."
+        - Experiment, learn and adjust along the way.
+        - "Reciprocity: what grows here can flow back to where it came from."
+        - "Openness: in how we work, share and collaborate."
+      who_link: "Who we are: heart, head and hands"
+    playing_the_future:
+      label: An essay
+      meta_description: "Playing the future: an essay on boxes and streams, and the courage to follow what is emerging."
+      english_only: ""
+      back: Back to How we work
     stories:
       featured_label: Featured Story
       title: Three Years in the Walenweeshuis
@@ -164,37 +366,6 @@ en:
       cta_title: The story continues.
       cta_text: "The Playground is looking for its next home. The community is still here — still creating, still connecting, still playing the future."
       cta_button: Get Involved
-    get_involved:
-      title: Step into the Flow
-      subtitle: "The Playground is open—where do you want to begin? Whether you're here to create, connect, or contribute, there's a place for you."
-      global_local_title: "Local Impact, Global Knowledge"
-      global_local_text: By sharing knowledge and resources between local communities and global networks, we empower self-production and governance. What is created locally flows into a global knowledge hub, allowing everyone to benefit.
-      create_title: Create & Experiment
-      create_text: "Launch your own NFT, DAO, or experiment with new ideas. The space is yours to explore."
-      start_a_project: Start a Project
-      discover_title: Discover & Connect
-      discover_text: "Wander through the Playground, check out live projects, and experience digital art."
-      explore: Explore
-      cocreate_title: Co-Create & Contribute
-      cocreate_text: "Meet creators, share knowledge, and help shape the Playground together."
-      join_a_community: Join a Community
-    now:
-      title: Live in the Playground
-      subtitle: Discover the projects happening right now in the Playground. Join in, learn, and help build the future.
-      active_projects: Active Projects
-      active_subtitle: See what we're currently working on and join in.
-      nft_museum: NFT Museum
-      nft_museum_desc: Together with Nima and artists, we're building an NFT exhibition.
-      more_info: More info
-      cosmolocal: Cosmolocal (May)
-      cosmolocal_desc: A month dedicated to connecting local and global knowledge.
-      join_in: Join in
-      entrepreneurs: Entrepreneur Onboarding
-      entrepreneurs_desc: We're introducing local entrepreneurs in the neighborhood to Web3 and the Playground.
-      connect: Connect
-      idea_title: Got an idea?
-      idea_text: The Playground grows through community initiatives. Want to organize or contribute something? Let us know!
-      start_project: Start a project
     events:
       title: Events in the Playground
       subtitle: "From meetups to exhibitions—discover what's happening in the Playground and join in!"
@@ -280,4 +451,3 @@ en:
       nft_access_text: Only keypass holders can mint and manage PLG.
       community_use_title: Community use
       community_use_text: "PLG is used as a loyalty token for visitors, making it easy to buy art and consumptions."
-    who_we_are:

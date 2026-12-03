@@ -1,0 +1,77 @@
+<% content_for :grid_word do %>DISCOVERY<% end %>
+<% content_for :title, t('.meta_title') %>
+<% content_for :description, t('.meta_description') %>
+<%
+  projects = [
+    { key: "nft_museum", tags: %w[art technology community], text: t('.go_story'), href: stories_path },
+    { key: "cosmolocal", tags: %w[community experiment], text: "cosmolocal.space", href: "https://cosmolocal.space/" },
+    { key: "entrepreneurs", tags: %w[technology community], text: nil, href: nil }
+  ]
+%>
+
+<%= render 'intro', label: t('.label'), title: t('.title'), subtitle: t('.subtitle') %>
+
+<section class="py-8">
+  <%= link_to stories_path, class: "intent-card block hover:no-underline" do %>
+    <div class="flex flex-col items-start gap-5 sm:flex-row">
+      <div class="relative w-full shrink-0 overflow-hidden rounded-xl sm:w-72" style="aspect-ratio:16/9;">
+        <iframe
+          src="https://iframe.mediadelivery.net/embed/460478/8a50afbd-7e31-4d00-8f37-cb5c79a5d54d?autoplay=false&preload=false"
+          title="<%= t('pages.stories.title') %>"
+          loading="lazy"
+          style="border:none;position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;"
+          tabindex="-1">
+        </iframe>
+      </div>
+      <div>
+        <span class="section-label text-muted"><%= t('.featured_label') %></span>
+        <h2 class="mt-1 mb-2 font-sans text-2xl"><%= t('pages.stories.title') %></h2>
+        <p class="text-base text-muted"><%= t('.featured_text') %></p>
+        <span class="mt-2 inline-flex items-center gap-1 text-sm font-bold"><%= t('.watch_and_read') %> <span aria-hidden="true">→</span></span>
+      </div>
+    </div>
+  <% end %>
+</section>
+
+<section class="py-12">
+  <h2 class="hand text-center"><%= t('.projects_title') %></h2>
+  <p class="mx-auto max-w-2xl text-center text-muted"><%= t('.projects_subtitle') %></p>
+  <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+    <% projects.each do |project| %>
+      <article id="<%= project[:key] %>" class="intent-card scroll-mt-8 hover:!transform-none">
+        <ul class="mb-3 flex flex-wrap gap-2" aria-label="<%= t('.themes') %>">
+          <% project[:tags].each do |tag| %>
+            <li class="rounded-full bg-soft px-3 py-1 text-xs font-semibold"><%= t(".tag_#{tag}") %></li>
+          <% end %>
+        </ul>
+        <h3 class="text-lg font-bold"><%= t("pages.shared.project_#{project[:key]}") %></h3>
+        <p class="text-base text-muted"><%= t("pages.shared.project_#{project[:key]}_desc") %></p>
+        <% if project[:href] %>
+          <div class="mt-4"><%= render 'layouts/button', text: project[:text], href: project[:href], size: "small" %></div>
+        <% end %>
+      </article>
+    <% end %>
+  </div>
+</section>
+
+<section class="py-12">
+  <h2 class="hand text-center"><%= t('.stories_title') %></h2>
+  <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2">
+    <% [ [ "essay", playing_the_future_path ], [ "vision", vision_path ], [ "networks", communities_path ], [ "gatherings", events_path ] ].each do |key, href| %>
+      <%= link_to href, class: "intent-card block hover:no-underline" do %>
+        <h3 class="text-lg font-bold"><%= t(".#{key}_title") %></h3>
+        <p class="text-base text-muted"><%= t(".#{key}_text") %></p>
+        <span class="inline-flex items-center gap-1 text-sm font-bold"><%= t('.read_more') %> <span aria-hidden="true">→</span></span>
+      <% end %>
+    <% end %>
+  </div>
+</section>
+
+<section class="py-12 text-center">
+  <h2 class="hand"><%= t('.idea_title') %></h2>
+  <p class="mx-auto max-w-xl text-muted"><%= t('.idea_text') %></p>
+  <div class="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+    <%= render 'layouts/button', text: contact_label, href: contact_href %>
+    <%= render 'layouts/button', text: t('.idea_community'), href: community_path, style: "secondary" %>
+  </div>
+</section>

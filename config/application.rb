@@ -25,5 +25,9 @@ module Plg
     # config.eager_load_paths << Rails.root.join("extras")
     config.i18n.available_locales = [:en, :nl]  
     config.i18n.default_locale = :en
+
+    # Public contact address shown on the site. Until it is set, contact links point to the gatherings calendar.
+    config.x.contact_email = ENV["PLAYGROUND_CONTACT_EMAIL"].presence
+    config.x.calendar_url = "https://lu.ma/playground.amsterdam"
   end
 end

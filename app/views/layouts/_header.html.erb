@@ -1,18 +1,20 @@
-<header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-7 sm:px-10">
-  <a href="<%= root_path %>" class="leading-none hover:no-underline" aria-label="Playground Amsterdam home">
-    <span class="hand block text-3xl font-bold tracking-tight sm:text-4xl">PLAYGROUND</span>
+<div data-controller="menu">
+<div class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-7 sm:px-10">
+  <a href="<%= root_path %>" class="shrink-0 leading-none hover:no-underline" aria-label="Playground Amsterdam beta home">
+    <span class="hand block text-3xl font-bold tracking-tight sm:text-4xl">PLAYGROUND<sup class="ml-0.5 align-super text-sm font-bold tracking-normal text-muted sm:text-base">beta</sup></span>
     <span class="mt-2 block pl-8 text-xs font-bold uppercase tracking-[.34em]">Amsterdam</span>
   </a>
 
   <!-- Desktop nav -->
-  <nav class="hidden items-center gap-6 text-sm font-semibold sm:flex">
-    <%= link_to t('global.menu.stories'), explore_path %>
-    <%= link_to t('global.menu.Events'), events_path %>
+  <nav class="hidden items-center gap-5 text-sm font-semibold lg:flex" aria-label="<%= t('global.menu.label') %>">
+    <% ApplicationHelper::MAIN_NAV.each do |page| %>
+      <%= nav_link_to page, class: "aria-[current=page]:underline aria-[current=page]:decoration-accent aria-[current=page]:decoration-4 aria-[current=page]:underline-offset-8" %>
+    <% end %>
     <% I18n.available_locales.each do |locale| %>
       <% unless I18n.locale == locale %>
-        <%= link_to url_for(locale: locale) do %>
+        <%= link_to url_for(locale: locale), lang: locale, hreflang: locale do %>
           <span class="flex items-center gap-1">
-            <%= image_tag("flag_#{locale}.png", width: "16", height: "11", alt: t(locale, scope: 'locales'), loading: "lazy") %>
+            <%= image_tag("flag_#{locale}.png", width: "16", height: "11", alt: "", loading: "lazy") %>
             <span><%= t(locale, scope: 'locales') %></span>
           </span>
         <% end %>
@@ -21,45 +23,42 @@
     <% if authenticated? %>
       <%= button_to t('global.menu.logout'), session_path, method: :delete, class: "btn-secondary !px-4 !py-2 !text-xs" %>
     <% else %>
-      <%= link_to t('global.menu.login'), new_session_path, class: "btn-primary !px-4 !py-2 !text-xs" %>
+      <%= link_to t('global.menu.login'), new_session_path, class: "btn-secondary !px-4 !py-2 !text-xs" %>
     <% end %>
+    <%= link_to t('global.menu.become_member'), community_path(anchor: "membership"), class: "btn-primary !px-4 !py-2 !text-xs" %>
   </nav>
 
   <!-- Mobile menu button -->
-  <div class="block sm:hidden">
-    <button id="menu-btn" class="rounded p-2 focus:outline-none" aria-label="Toggle menu">
-      <svg id="hamburger-icon" class="h-7 w-7 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+  <div class="block lg:hidden">
+    <button type="button" class="rounded p-2 focus:outline-none" aria-label="<%= t('global.menu.toggle') %>" aria-controls="mobile-menu" aria-expanded="false"
+            data-menu-target="button" data-action="menu#toggle">
+      <svg data-menu-target="open" class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
       </svg>
-      <svg id="close-icon" class="hidden h-7 w-7 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <svg data-menu-target="close" class="hidden h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
       </svg>
     </button>
   </div>
-</header>
+</div>
 
 <!-- Mobile menu -->
-<div id="mobile-menu" class="hidden sm:hidden">
-  <nav class="mx-auto flex max-w-7xl flex-col gap-4 px-6 pb-6 text-lg font-semibold">
-    <%= link_to t('global.menu.stories'), explore_path %>
-    <%= link_to t('global.menu.Events'), events_path %>
+<div id="mobile-menu" class="hidden lg:hidden" data-menu-target="menu">
+  <nav class="mx-auto flex max-w-7xl flex-col gap-4 px-6 pb-6 text-lg font-semibold" aria-label="<%= t('global.menu.label') %>">
+    <% ApplicationHelper::MAIN_NAV.each do |page| %>
+      <%= nav_link_to page %>
+    <% end %>
+    <% I18n.available_locales.each do |locale| %>
+      <% unless I18n.locale == locale %>
+        <%= link_to t(locale, scope: 'locales'), url_for(locale: locale), lang: locale, hreflang: locale, class: "text-base" %>
+      <% end %>
+    <% end %>
+    <%= link_to t('global.menu.become_member'), community_path(anchor: "membership"), class: "btn-primary text-center" %>
     <% if authenticated? %>
-      <%= button_to t('global.menu.logout'), session_path, method: :delete %>
+      <%= button_to t('global.menu.logout'), session_path, method: :delete, class: "btn-secondary w-full" %>
     <% else %>
-      <%= link_to t('global.menu.login'), new_session_path, class: "btn-primary text-center" %>
+      <%= link_to t('global.menu.login'), new_session_path, class: "btn-secondary text-center" %>
     <% end %>
   </nav>
 </div>
-
-<script>
-  const menuToggle = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const hamburgerIcon = document.getElementById('hamburger-icon');
-  const closeIcon = document.getElementById('close-icon');
-
-  menuToggle.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-    hamburgerIcon.classList.toggle('hidden');
-    closeIcon.classList.toggle('hidden');
-  });
-</script>
+</div>

@@ -1,0 +1,61 @@
+<% content_for :grid_word do %>EMERGENCE<% end %>
+<% content_for :title, t('.meta_title') %>
+<% content_for :description, t('.meta_description') %>
+
+<%= render 'intro', label: t('.label'), title: t('.title'), subtitle: t('.subtitle') %>
+
+<section class="py-8">
+  <div class="mx-auto max-w-2xl">
+    <h2 class="hand text-center"><%= t('.emerge_title') %></h2>
+    <p><%= t('.emerge_text_1') %></p>
+    <p><%= t('.emerge_text_2') %></p>
+    <p><%= t('.emerge_text_3') %></p>
+  </div>
+</section>
+
+<section id="head-heart-hara" class="scroll-mt-8 py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <h2 class="hand"><%= t('pages.shared.hhh_title') %></h2>
+    <p class="text-muted"><%= t('.hhh_intro') %></p>
+  </div>
+  <div class="mt-8 grid items-center gap-10 md:grid-cols-2">
+    <%= render 'head_heart_hara' %>
+    <dl class="space-y-6">
+      <% %w[head heart hara].each do |key| %>
+        <div>
+          <dt class="hand text-2xl font-bold"><%= t("pages.shared.#{key}") %></dt>
+          <dd class="mt-1 text-muted"><%= t(".#{key}_text") %></dd>
+        </div>
+      <% end %>
+    </dl>
+  </div>
+  <p class="mx-auto mt-10 max-w-2xl text-center hand text-2xl"><%= t('.hhh_together') %></p>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto grid max-w-4xl gap-4 md:grid-cols-2">
+    <% %w[contact attune cocreate experiment].each do |key| %>
+      <div class="intent-card hover:!transform-none">
+        <h3 class="text-lg font-bold"><%= t(".#{key}_title") %></h3>
+        <p class="text-base text-muted"><%= t(".#{key}_text") %></p>
+      </div>
+    <% end %>
+  </div>
+</section>
+
+<section class="py-12">
+  <div class="mx-auto max-w-2xl text-center">
+    <p class="section-label mb-4"><%= t('.essay_label') %></p>
+    <h2 class="hand"><%= t('.essay_title') %></h2>
+    <p class="text-muted"><%= t('.essay_text') %></p>
+    <div class="mt-6"><%= render 'layouts/button', text: t('.essay_link'), href: playing_the_future_path, style: "secondary" %></div>
+  </div>
+</section>
+
+<section class="py-12 text-center">
+  <h2 class="hand"><%= t('.cta_title') %></h2>
+  <div class="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+    <%= render 'layouts/button', text: t('.cta_what_we_do'), href: what_we_do_path %>
+    <%= render 'layouts/button', text: t('.cta_community'), href: community_path, style: "secondary" %>
+  </div>
+</section>
